@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T05:26:35.408Z",
+  "updatedAt": "2026-11-28T16:28:53.006Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,66 +8,60 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8167",
-      "title": "SCP-8167",
-      "alternateTitle": "Hot Wheels",
-      "rating": 3,
-      "createdAt": "2025-06-16T02:39:54.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6544",
+      "title": "SCP-6544",
+      "alternateTitle": "四是",
+      "rating": 19,
+      "createdAt": "2022-06-17T10:20:12.000Z",
       "tags": [
-        "abnormalities",
-        "director-bold",
-        "mind-affecting",
+        "biohazard",
+        "historical",
+        "humanoid",
+        "keter",
+        "scp",
+        "subterranean"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Belakey"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-2618",
+      "title": "SCP-2618",
+      "alternateTitle": "This Is How Confidentiality Works, Right?",
+      "rating": 18,
+      "createdAt": "2016-08-05T04:45:31.000Z",
+      "tags": [
+        "electrical",
+        "extradimensional",
         "safe",
         "scp",
-        "sleep",
-        "toy",
-        "vehicle"
+        "teleportation"
       ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Hot_wheels.jpg/960px-Hot_wheels.jpg?20210121155335",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2618/warpwand.png",
       "authors": [
-        "Solios"
+        "Mf99k"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8396",
-      "title": "SCP-8396",
-      "alternateTitle": "Uncertainly Existing Object",
-      "rating": 15,
-      "createdAt": "2025-10-19T08:37:19.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6053",
+      "title": "SCP-6053",
+      "alternateTitle": "Dead Elysium",
+      "rating": 19,
+      "createdAt": "2021-11-12T21:35:22.000Z",
       "tags": [
-        "esoteric-class",
-        "infohazard",
-        "k-class-scenario",
-        "language",
-        "reality-bending",
+        "cadaver",
+        "extradimensional",
+        "location",
+        "portal",
+        "safe",
         "scp",
-        "structure"
+        "serpents-hand"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "MrOnionBread"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9975",
-      "title": "SCP-9975",
-      "alternateTitle": "THE SCP FOUNDATION EXPERIENCE",
-      "rating": 11,
-      "createdAt": "2026-04-20T11:29:26.000Z",
-      "tags": [
-        "bleak",
-        "building",
-        "compulsion",
-        "document",
-        "foundation-made",
-        "foundation-personnel",
-        "game",
-        "neutralized",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Shapey"
+        "SynthPanda_"
       ]
     }
   ]

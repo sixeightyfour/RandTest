@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:28:53.006Z",
+  "updatedAt": "2026-11-29T04:30:07.712Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,60 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6544",
-      "title": "SCP-6544",
-      "alternateTitle": "四是",
-      "rating": 19,
-      "createdAt": "2022-06-17T10:20:12.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-027-de-j",
+      "title": "SCP-027-DE-J",
+      "alternateTitle": "The big bad tap hen",
+      "rating": 12,
+      "createdAt": "2022-05-12T17:19:16.000Z",
       "tags": [
-        "biohazard",
-        "historical",
-        "humanoid",
+        "animal",
+        "bird",
+        "food",
+        "international",
+        "joke",
         "keter",
-        "scp",
-        "subterranean"
+        "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "http://scp-wiki-de.wikidot.com/local--files/scp-027-de-j/huhn.JPG",
       "authors": [
-        "Belakey"
+        "Balthuris",
+        "Karpfisch"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-2618",
-      "title": "SCP-2618",
-      "alternateTitle": "This Is How Confidentiality Works, Right?",
-      "rating": 18,
-      "createdAt": "2016-08-05T04:45:31.000Z",
-      "tags": [
-        "electrical",
-        "extradimensional",
-        "safe",
-        "scp",
-        "teleportation"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2618/warpwand.png",
-      "authors": [
-        "Mf99k"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6053",
-      "title": "SCP-6053",
-      "alternateTitle": "Dead Elysium",
+      "url": "http://scp-wiki.wikidot.com/scp-6536",
+      "title": "SCP-6536",
+      "alternateTitle": "The Hubris of Megapenthes",
       "rating": 19,
-      "createdAt": "2021-11-12T21:35:22.000Z",
+      "createdAt": "2023-11-22T23:20:13.000Z",
       "tags": [
         "cadaver",
-        "extradimensional",
-        "location",
-        "portal",
-        "safe",
-        "scp",
-        "serpents-hand"
+        "electrical",
+        "euclid",
+        "indestructible",
+        "radioactive",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "SynthPanda_"
+        "Baronjoe"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6518",
+      "title": "SCP-6518",
+      "alternateTitle": "Hell is other People",
+      "rating": 11,
+      "createdAt": "2024-10-16T19:27:19.000Z",
+      "tags": [
+        "abnormalities",
+        "building",
+        "cognitohazard",
+        "meta",
+        "narrative",
+        "scp",
+        "thaumiel"
+      ],
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/hell-is-other-people/Bunker",
+      "authors": [
+        "Nylo"
       ]
     }
   ]

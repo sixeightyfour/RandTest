@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:30:07.712Z",
+  "updatedAt": "2026-11-29T16:36:32.090Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,63 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-027-de-j",
-      "title": "SCP-027-DE-J",
-      "alternateTitle": "The big bad tap hen",
-      "rating": 12,
-      "createdAt": "2022-05-12T17:19:16.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8967",
+      "title": "SCP-8967",
+      "alternateTitle": "BLINKER CHECK",
+      "rating": 8,
+      "createdAt": "2025-09-28T16:11:13.000Z",
       "tags": [
-        "animal",
-        "bird",
-        "food",
-        "international",
-        "joke",
-        "keter",
-        "scp"
+        "end-of-death",
+        "extradimensional",
+        "safe",
+        "scp",
+        "teleportation",
+        "vehicle"
       ],
-      "thumbnailUrl": "http://scp-wiki-de.wikidot.com/local--files/scp-027-de-j/huhn.JPG",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8967/Car.1/medium.jpg",
       "authors": [
-        "Balthuris",
-        "Karpfisch"
+        "ThatHideousStrength"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6536",
-      "title": "SCP-6536",
-      "alternateTitle": "The Hubris of Megapenthes",
-      "rating": 19,
-      "createdAt": "2023-11-22T23:20:13.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9869",
+      "title": "SCP-9869",
+      "alternateTitle": "Every Kind of Thing",
+      "rating": 24,
+      "createdAt": "2025-11-15T21:57:44.000Z",
       "tags": [
-        "cadaver",
-        "electrical",
-        "euclid",
-        "indestructible",
-        "radioactive",
-        "scp"
+        "alive",
+        "archon",
+        "extraterrestrial",
+        "sapient",
+        "science-fiction",
+        "scp",
+        "temporal",
+        "xenofiction"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Baronjoe"
+        "whenwerewe"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6518",
-      "title": "SCP-6518",
-      "alternateTitle": "Hell is other People",
-      "rating": 11,
-      "createdAt": "2024-10-16T19:27:19.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8196",
+      "title": "SCP-8196",
+      "alternateTitle": "Lily/Gristle",
+      "rating": 17,
+      "createdAt": "2025-05-19T21:27:44.000Z",
       "tags": [
-        "abnormalities",
-        "building",
-        "cognitohazard",
-        "meta",
-        "narrative",
-        "scp",
-        "thaumiel"
+        "computer",
+        "esoteric-class",
+        "historical",
+        "language",
+        "memetic",
+        "online",
+        "scp"
       ],
-      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/hell-is-other-people/Bunker",
+      "thumbnailUrl": "http://scp-sandbox-3.wikidot.com/local--files/lilygristle/Shoe%20Baby",
       "authors": [
-        "Nylo"
+        "MadHumanist"
       ]
     }
   ]

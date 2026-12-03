@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:21:25.388Z",
+  "updatedAt": "2026-12-03T17:37:28.019Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,58 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6236",
-      "title": "SCP-6236",
-      "alternateTitle": "A Motel Elevator",
-      "rating": 24,
-      "createdAt": "2021-12-30T03:23:54.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-1997-j",
+      "title": "SCP-1997-J",
+      "alternateTitle": "Pro-Pain",
+      "rating": 18,
+      "createdAt": "2022-06-18T13:57:51.000Z",
       "tags": [
-        "building",
+        "alive",
+        "ectoentropic",
         "euclid",
-        "extradimensional",
+        "humanoid",
+        "joke",
+        "sapient",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1997-j/weapons.jpg",
+      "authors": [
+        "Blue Foot"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9612",
+      "title": "SCP-9612",
+      "alternateTitle": "They Stood in the Fire",
+      "rating": 13,
+      "createdAt": "2025-11-02T16:30:45.000Z",
+      "tags": [
+        "cognitohazard",
+        "fire",
+        "hallucination",
+        "mind-affecting",
+        "religious",
+        "ritual",
+        "safe",
         "scp",
-        "teleportation"
-      ],
-      "thumbnailUrl": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a89885f3-67b6-49f7-a738-67190a00abf1/d4f7xzi-0a540fcd-bc74-46ee-9608-70707fe40624.jpg/v1/fill/w_737,h_1084,q_75,strp/haunted_hallway_by_hjoranna-d4f7xzi.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwic3ViIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl0sIm9iaiI6W1t7InBhdGgiOiIvZi9hODk4ODVmMy02N2I2LTQ5ZjctYTczOC02NzE5MGEwMGFiZjEvZDRmN3h6aS0wYTU0MGZjZC1iYzc0LTQ2ZWUtOTYwOC03MDcwN2ZlNDA2MjQuanBnIiwid2lkdGgiOiI8PTczNyIsImhlaWdodCI6Ijw9MTA4NCJ9XV19.iQhxmjnNPuUI49ITxu20SX-P4gQR83GKhyRxMLKlPtQ",
-      "authors": [
-        "Inertia_comrade"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-5129",
-      "title": "SCP-5129",
-      "alternateTitle": "The Light, The Heat (In Your Eyes)",
-      "rating": 19,
-      "createdAt": "2021-02-18T15:14:30.000Z",
-      "tags": [
-        "cupid2021",
-        "extradimensional",
-        "location",
-        "meteorological",
-        "safe",
-        "scp"
+        "structure"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "VoidLady"
+        "8bitbreadbox"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7512",
-      "title": "SCP-7512",
-      "alternateTitle": "A Pound of Flesh",
-      "rating": 20,
-      "createdAt": "2023-08-26T22:26:24.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7174",
+      "title": "SCP-7174",
+      "alternateTitle": "The Faith to Connect People",
+      "rating": 13,
+      "createdAt": "2023-01-04T19:25:25.000Z",
       "tags": [
-        "biological",
-        "cadaver",
-        "remixcon2023",
+        "coldpostcon",
+        "computer",
+        "foundation-made",
+        "portal",
         "safe",
-        "scp"
+        "scp",
+        "spatial",
+        "tactical-theology",
+        "transmission"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7174/Wpvg_chart_views.png",
       "authors": [
-        "fabuIa"
+        "Rigen"
       ]
     }
   ]

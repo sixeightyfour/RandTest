@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:58:39.742Z",
+  "updatedAt": "2026-12-04T22:52:25.098Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-3580",
-      "title": "SCP-3580",
-      "alternateTitle": "Honor In Blood",
-      "rating": 19,
-      "createdAt": "2024-01-29T16:50:18.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8496",
+      "title": "SCP-8496",
+      "alternateTitle": "Entrusted",
+      "rating": 14,
+      "createdAt": "2025-08-23T01:51:59.000Z",
       "tags": [
-        "extremity",
-        "hostile",
+        "broken-god",
+        "esoteric-class",
         "humanoid",
         "keter",
-        "sapient",
         "scp",
-        "thaumaturgy",
-        "uncontained"
+        "thaumiel"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/fragment:scp-3580-0/Prosthetic/medium.jpg",
+      "thumbnailUrl": "",
       "authors": [
-        "Roufhous"
+        "SynEnt"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9717",
-      "title": "SCP-9717",
-      "alternateTitle": "The Realized We & The Terrible I",
-      "rating": 9,
-      "createdAt": "2026-01-23T17:39:46.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9427",
+      "title": "SCP-9427",
+      "alternateTitle": "The Chernobyl Canine",
+      "rating": 10,
+      "createdAt": "2026-05-06T02:09:42.000Z",
       "tags": [
         "alive",
-        "dumbcon2026-unofficial",
-        "humanoid",
-        "neutralized",
-        "sapient",
+        "animal",
+        "canine",
+        "euclid",
+        "indestructible",
+        "radioactive",
         "scp",
-        "self-repairing"
+        "transfiguration"
       ],
-      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/agentcheese1/baldman.jpg",
+      "thumbnailUrl": "https://cdn.imgchest.com/files/d3501b5843a9.png",
       "authors": [
-        "AgentCheese"
+        "sevenofsuns"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6708",
-      "title": "SCP-6708",
-      "alternateTitle": "Breaking Hellfire",
-      "rating": 20,
-      "createdAt": "2021-10-23T03:35:56.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6243",
+      "title": "SCP-6243",
+      "alternateTitle": "Frau Holle",
+      "rating": 16,
+      "createdAt": "2022-04-17T09:38:59.000Z",
       "tags": [
-        "abnormalities",
-        "auditory",
-        "hallucination",
-        "mechanical",
-        "pending",
-        "scp",
-        "tactile",
-        "tool"
+        "alive",
+        "ectoentropic",
+        "euclid",
+        "extradimensional",
+        "humanoid",
+        "sapient",
+        "scp"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6708/machine.jpg",
+      "thumbnailUrl": "",
       "authors": [
-        "NDHeckfire"
+        "Evolie"
       ]
     }
   ]

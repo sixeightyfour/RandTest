@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:37:28.019Z",
+  "updatedAt": "2026-12-04T11:58:39.742Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,67 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-1997-j",
-      "title": "SCP-1997-J",
-      "alternateTitle": "Pro-Pain",
-      "rating": 18,
-      "createdAt": "2022-06-18T13:57:51.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-3580",
+      "title": "SCP-3580",
+      "alternateTitle": "Honor In Blood",
+      "rating": 19,
+      "createdAt": "2024-01-29T16:50:18.000Z",
+      "tags": [
+        "extremity",
+        "hostile",
+        "humanoid",
+        "keter",
+        "sapient",
+        "scp",
+        "thaumaturgy",
+        "uncontained"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/fragment:scp-3580-0/Prosthetic/medium.jpg",
+      "authors": [
+        "Roufhous"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9717",
+      "title": "SCP-9717",
+      "alternateTitle": "The Realized We & The Terrible I",
+      "rating": 9,
+      "createdAt": "2026-01-23T17:39:46.000Z",
       "tags": [
         "alive",
-        "ectoentropic",
-        "euclid",
+        "dumbcon2026-unofficial",
         "humanoid",
-        "joke",
+        "neutralized",
         "sapient",
-        "scp"
+        "scp",
+        "self-repairing"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-1997-j/weapons.jpg",
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/agentcheese1/baldman.jpg",
       "authors": [
-        "Blue Foot"
+        "AgentCheese"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9612",
-      "title": "SCP-9612",
-      "alternateTitle": "They Stood in the Fire",
-      "rating": 13,
-      "createdAt": "2025-11-02T16:30:45.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6708",
+      "title": "SCP-6708",
+      "alternateTitle": "Breaking Hellfire",
+      "rating": 20,
+      "createdAt": "2021-10-23T03:35:56.000Z",
       "tags": [
-        "cognitohazard",
-        "fire",
+        "abnormalities",
+        "auditory",
         "hallucination",
-        "mind-affecting",
-        "religious",
-        "ritual",
-        "safe",
+        "mechanical",
+        "pending",
         "scp",
-        "structure"
+        "tactile",
+        "tool"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6708/machine.jpg",
       "authors": [
-        "8bitbreadbox"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7174",
-      "title": "SCP-7174",
-      "alternateTitle": "The Faith to Connect People",
-      "rating": 13,
-      "createdAt": "2023-01-04T19:25:25.000Z",
-      "tags": [
-        "coldpostcon",
-        "computer",
-        "foundation-made",
-        "portal",
-        "safe",
-        "scp",
-        "spatial",
-        "tactical-theology",
-        "transmission"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7174/Wpvg_chart_views.png",
-      "authors": [
-        "Rigen"
+        "NDHeckfire"
       ]
     }
   ]

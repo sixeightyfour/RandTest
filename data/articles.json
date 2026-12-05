@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:05:52.399Z",
+  "updatedAt": "2026-12-05T16:40:31.536Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,77 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9402",
-      "title": "SCP-9402",
-      "alternateTitle": "Capitalism Raticalised Me",
-      "rating": 3,
-      "createdAt": "2026-05-16T22:59:31.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7642",
+      "title": "SCP-7642",
+      "alternateTitle": "A Monument To All Your Sins",
+      "rating": 21,
+      "createdAt": "2025-07-17T19:48:38.000Z",
       "tags": [
-        "alive",
-        "animal",
-        "euclid",
-        "humanoid",
-        "illustrated",
-        "location",
-        "rodent",
-        "sapient",
-        "scp",
-        "sport",
-        "sportscon2026",
-        "thaumaturgy"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9402/ratsratswearetherats.png",
-      "authors": [
-        "DappledDaspletosaur"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9776",
-      "title": "SCP-9776",
-      "alternateTitle": "D.C Fleshgait",
-      "rating": 24,
-      "createdAt": "2025-11-28T03:48:38.000Z",
-      "tags": [
-        "absurdism",
-        "alive",
-        "black-comedy",
-        "body-horror",
-        "comedy",
-        "euclid",
-        "historical",
-        "horror",
-        "humanoid",
-        "murder-monster",
-        "pentagram",
-        "political",
-        "predatory",
-        "psychological-horror",
-        "reanimation",
-        "scp",
-        "unusual-incidents-unit"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9776/George%20Washington%20Fleshgait.jpg",
-      "authors": [
-        "CRAt26"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9497",
-      "title": "SCP-9497",
-      "alternateTitle": "Record Label Contract",
-      "rating": 7,
-      "createdAt": "2026-06-03T19:58:01.000Z",
-      "tags": [
-        "corporate",
-        "document",
-        "keter",
-        "legal",
-        "musical",
+        "daevite",
+        "safe",
+        "sarkic",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Agate"
+        "Nocturned"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6730",
+      "title": "SCP-6730",
+      "alternateTitle": "The Untouchable",
+      "rating": 16,
+      "createdAt": "2024-01-01T03:20:17.000Z",
+      "tags": [
+        "alive",
+        "animal",
+        "electrical",
+        "fish",
+        "mind-affecting",
+        "predatory",
+        "safe",
+        "scp",
+        "species",
+        "swarm",
+        "uncontained"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Luminous_Fish_of_the_Deep_Sea.jpg",
+      "authors": [
+        "Novelestia"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-cn-1357",
+      "title": "SCP-CN-1357",
+      "alternateTitle": "Online Wayback Machine",
+      "rating": 8,
+      "createdAt": "2024-06-10T17:44:04.000Z",
+      "tags": [
+        "appliance",
+        "electronic",
+        "international",
+        "online",
+        "safe",
+        "scp",
+        "temporal"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Dr Talcite",
+        "Dr Talcite"
       ]
     }
   ]

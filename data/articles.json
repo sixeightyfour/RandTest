@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:52:25.098Z",
+  "updatedAt": "2026-12-05T05:05:52.399Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,63 +8,77 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8496",
-      "title": "SCP-8496",
-      "alternateTitle": "Entrusted",
-      "rating": 14,
-      "createdAt": "2025-08-23T01:51:59.000Z",
-      "tags": [
-        "broken-god",
-        "esoteric-class",
-        "humanoid",
-        "keter",
-        "scp",
-        "thaumiel"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "SynEnt"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9427",
-      "title": "SCP-9427",
-      "alternateTitle": "The Chernobyl Canine",
-      "rating": 10,
-      "createdAt": "2026-05-06T02:09:42.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9402",
+      "title": "SCP-9402",
+      "alternateTitle": "Capitalism Raticalised Me",
+      "rating": 3,
+      "createdAt": "2026-05-16T22:59:31.000Z",
       "tags": [
         "alive",
         "animal",
-        "canine",
         "euclid",
-        "indestructible",
-        "radioactive",
+        "humanoid",
+        "illustrated",
+        "location",
+        "rodent",
+        "sapient",
         "scp",
-        "transfiguration"
+        "sport",
+        "sportscon2026",
+        "thaumaturgy"
       ],
-      "thumbnailUrl": "https://cdn.imgchest.com/files/d3501b5843a9.png",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9402/ratsratswearetherats.png",
       "authors": [
-        "sevenofsuns"
+        "DappledDaspletosaur"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6243",
-      "title": "SCP-6243",
-      "alternateTitle": "Frau Holle",
-      "rating": 16,
-      "createdAt": "2022-04-17T09:38:59.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9776",
+      "title": "SCP-9776",
+      "alternateTitle": "D.C Fleshgait",
+      "rating": 24,
+      "createdAt": "2025-11-28T03:48:38.000Z",
       "tags": [
+        "absurdism",
         "alive",
-        "ectoentropic",
+        "black-comedy",
+        "body-horror",
+        "comedy",
         "euclid",
-        "extradimensional",
+        "historical",
+        "horror",
         "humanoid",
-        "sapient",
+        "murder-monster",
+        "pentagram",
+        "political",
+        "predatory",
+        "psychological-horror",
+        "reanimation",
+        "scp",
+        "unusual-incidents-unit"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9776/George%20Washington%20Fleshgait.jpg",
+      "authors": [
+        "CRAt26"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9497",
+      "title": "SCP-9497",
+      "alternateTitle": "Record Label Contract",
+      "rating": 7,
+      "createdAt": "2026-06-03T19:58:01.000Z",
+      "tags": [
+        "corporate",
+        "document",
+        "keter",
+        "legal",
+        "musical",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Evolie"
+        "Agate"
       ]
     }
   ]

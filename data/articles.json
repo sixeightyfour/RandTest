@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:45:58.889Z",
+  "updatedAt": "2026-12-06T16:41:13.789Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,67 +8,81 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9976",
-      "title": "SCP-9976",
-      "alternateTitle": "Kessler Syndrome With Chinese Characteristics",
-      "rating": 5,
-      "createdAt": "2025-11-13T17:47:47.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9229",
+      "title": "SCP-9229",
+      "alternateTitle": "O Sancta Simplicitas!",
+      "rating": 12,
+      "createdAt": "2025-10-04T01:06:28.000Z",
       "tags": [
-        "electronic",
+        "9000",
+        "abnormalities",
+        "apocalyptic",
+        "artifact",
+        "biohazard",
+        "body-horror",
+        "co-authored",
+        "euclid",
+        "explained",
         "extraterrestrial",
-        "keter",
-        "media",
-        "political",
-        "sapient",
-        "satellite",
+        "horror",
+        "language",
+        "mechanical",
+        "moon",
+        "pattern-screamer",
+        "reality-bending",
+        "science-fiction",
         "scp",
-        "transmission"
+        "structure"
       ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/S115e07201.jpg/960px-S115e07201.jpg",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/fragment:scp-9229-0/Iapetus_Voyager2_flyby_sequence.jpg",
       "authors": [
-        "good_vibrations"
+        "BlackMonday",
+        "Rendi"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8431",
-      "title": "SCP-8431",
-      "alternateTitle": "The End Of May",
-      "rating": 18,
-      "createdAt": "2026-01-25T14:36:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-4956",
+      "title": "SCP-4956",
+      "alternateTitle": "Screaming At The Void",
+      "rating": 21,
+      "createdAt": "2020-02-25T18:19:35.000Z",
+      "tags": [
+        "acoustic",
+        "autonomous",
+        "co-authored",
+        "euclid",
+        "geological",
+        "historical",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-4956/Bulldozer_and_steamroller_during_the_construction_of_Gibraltar_Airport%2C_1941.jpg",
+      "authors": [
+        "Anonymous",
+        "gigaslayer105"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8259",
+      "title": "SCP-8259",
+      "alternateTitle": "The Afanc",
+      "rating": 14,
+      "createdAt": "2025-12-06T10:13:41.000Z",
       "tags": [
         "alive",
         "animal",
-        "canine",
-        "computer",
-        "electronic",
-        "noosphere",
-        "pending",
-        "scp",
-        "uncontained"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "HedgehogInATree"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6589",
-      "title": "SCP-6589",
-      "alternateTitle": "Death of the artist",
-      "rating": 16,
-      "createdAt": "2022-09-04T15:49:26.000Z",
-      "tags": [
-        "are-we-cool-yet",
-        "artistic",
-        "cognitohazard",
+        "aquatic",
+        "black-comedy",
+        "chaos-on-the-monolith",
+        "comedy",
         "euclid",
-        "memetic",
-        "scp",
-        "visual"
+        "folklore-dept",
+        "from-120s-archives",
+        "sapient",
+        "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8259/Betws-y-coed_o'r_awyr_-_aerial_view_of_Betws-y-coed,_Gwynedd,_Wales_27.jpg",
       "authors": [
-        "DrowningDutchman"
+        "vilsolad"
       ]
     }
   ]

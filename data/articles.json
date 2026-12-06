@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:40:31.536Z",
+  "updatedAt": "2026-12-06T04:45:58.889Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7642",
-      "title": "SCP-7642",
-      "alternateTitle": "A Monument To All Your Sins",
-      "rating": 21,
-      "createdAt": "2025-07-17T19:48:38.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9976",
+      "title": "SCP-9976",
+      "alternateTitle": "Kessler Syndrome With Chinese Characteristics",
+      "rating": 5,
+      "createdAt": "2025-11-13T17:47:47.000Z",
       "tags": [
-        "daevite",
-        "safe",
-        "sarkic",
-        "scp"
+        "electronic",
+        "extraterrestrial",
+        "keter",
+        "media",
+        "political",
+        "sapient",
+        "satellite",
+        "scp",
+        "transmission"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/S115e07201.jpg/960px-S115e07201.jpg",
       "authors": [
-        "Nocturned"
+        "good_vibrations"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6730",
-      "title": "SCP-6730",
-      "alternateTitle": "The Untouchable",
-      "rating": 16,
-      "createdAt": "2024-01-01T03:20:17.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8431",
+      "title": "SCP-8431",
+      "alternateTitle": "The End Of May",
+      "rating": 18,
+      "createdAt": "2026-01-25T14:36:28.000Z",
       "tags": [
         "alive",
         "animal",
-        "electrical",
-        "fish",
-        "mind-affecting",
-        "predatory",
-        "safe",
-        "scp",
-        "species",
-        "swarm",
-        "uncontained"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Luminous_Fish_of_the_Deep_Sea.jpg",
-      "authors": [
-        "Novelestia"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-cn-1357",
-      "title": "SCP-CN-1357",
-      "alternateTitle": "Online Wayback Machine",
-      "rating": 8,
-      "createdAt": "2024-06-10T17:44:04.000Z",
-      "tags": [
-        "appliance",
+        "canine",
+        "computer",
         "electronic",
-        "international",
-        "online",
-        "safe",
+        "noosphere",
+        "pending",
         "scp",
-        "temporal"
+        "uncontained"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Dr Talcite",
-        "Dr Talcite"
+        "HedgehogInATree"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6589",
+      "title": "SCP-6589",
+      "alternateTitle": "Death of the artist",
+      "rating": 16,
+      "createdAt": "2022-09-04T15:49:26.000Z",
+      "tags": [
+        "are-we-cool-yet",
+        "artistic",
+        "cognitohazard",
+        "euclid",
+        "memetic",
+        "scp",
+        "visual"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "DrowningDutchman"
       ]
     }
   ]

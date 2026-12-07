@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:04:51.809Z",
+  "updatedAt": "2026-12-07T21:08:49.089Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,75 +8,73 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9776",
-      "title": "SCP-9776",
-      "alternateTitle": "D.C Fleshgait",
-      "rating": 24,
-      "createdAt": "2025-11-28T03:48:38.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9127",
+      "title": "SCP-9127",
+      "alternateTitle": "FABRICATED WORSHIP",
+      "rating": 16,
+      "createdAt": "2026-05-24T08:39:01.000Z",
       "tags": [
-        "absurdism",
-        "alive",
-        "black-comedy",
-        "body-horror",
-        "comedy",
+        "compulsion",
+        "demon",
+        "dream",
         "euclid",
-        "historical",
-        "horror",
-        "humanoid",
-        "murder-monster",
-        "pentagram",
-        "political",
-        "predatory",
-        "psychological-horror",
-        "reanimation",
+        "hallucination",
+        "knowledge",
+        "musical",
+        "religious",
+        "religious-fiction",
         "scp",
-        "unusual-incidents-unit"
+        "sculpture",
+        "thaumaturgy"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9776/George%20Washington%20Fleshgait.jpg",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9127/Baroque_Flute.jpg",
       "authors": [
-        "CRAt26"
+        "Cookiesof"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6040",
-      "title": "SCP-6040",
-      "alternateTitle": "Cat Warbler",
-      "rating": 15,
-      "createdAt": "2021-05-27T07:34:18.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7134",
+      "title": "SCP-7134",
+      "alternateTitle": "Born 'Neath a Lucky Star",
+      "rating": 14,
+      "createdAt": "2022-08-01T03:23:35.000Z",
       "tags": [
-        "6000",
+        "7000",
         "alive",
         "animal",
-        "cephalopod",
-        "cernunnos",
-        "predatory",
+        "intangible",
+        "keter",
+        "probability",
+        "reality-bending",
+        "sapient",
         "scp",
-        "wilsons-wildlife"
+        "undervegas"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/fragment:scp-7134-1/blackwood_SCP-7000_taxidermy/medium.jpg",
       "authors": [
-        "Jorako"
+        "Pinoccappuccino"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8903",
-      "title": "SCP-8903",
-      "alternateTitle": "The Dying Tree",
-      "rating": 4,
-      "createdAt": "2024-09-26T21:15:34.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8336",
+      "title": "SCP-8336",
+      "alternateTitle": "A Mosquito's Song",
+      "rating": 15,
+      "createdAt": "2025-07-08T18:50:45.000Z",
       "tags": [
-        "adaptive",
-        "alive",
-        "euclid",
-        "light",
-        "meteorological",
-        "plant",
-        "scp",
-        "thermal"
+        "acoustic",
+        "but-a-dream",
+        "demon",
+        "extradimensional",
+        "horror",
+        "mystery",
+        "neutralized",
+        "psychological-horror",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "EnderFender"
+        "incrediblywackycat"
       ]
     }
   ]

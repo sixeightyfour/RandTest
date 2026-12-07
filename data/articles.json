@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:41:13.789Z",
+  "updatedAt": "2026-12-07T05:04:51.809Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,81 +8,75 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9229",
-      "title": "SCP-9229",
-      "alternateTitle": "O Sancta Simplicitas!",
-      "rating": 12,
-      "createdAt": "2025-10-04T01:06:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9776",
+      "title": "SCP-9776",
+      "alternateTitle": "D.C Fleshgait",
+      "rating": 24,
+      "createdAt": "2025-11-28T03:48:38.000Z",
       "tags": [
-        "9000",
-        "abnormalities",
-        "apocalyptic",
-        "artifact",
-        "biohazard",
-        "body-horror",
-        "co-authored",
-        "euclid",
-        "explained",
-        "extraterrestrial",
-        "horror",
-        "language",
-        "mechanical",
-        "moon",
-        "pattern-screamer",
-        "reality-bending",
-        "science-fiction",
-        "scp",
-        "structure"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/fragment:scp-9229-0/Iapetus_Voyager2_flyby_sequence.jpg",
-      "authors": [
-        "BlackMonday",
-        "Rendi"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-4956",
-      "title": "SCP-4956",
-      "alternateTitle": "Screaming At The Void",
-      "rating": 21,
-      "createdAt": "2020-02-25T18:19:35.000Z",
-      "tags": [
-        "acoustic",
-        "autonomous",
-        "co-authored",
-        "euclid",
-        "geological",
-        "historical",
-        "scp"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-4956/Bulldozer_and_steamroller_during_the_construction_of_Gibraltar_Airport%2C_1941.jpg",
-      "authors": [
-        "Anonymous",
-        "gigaslayer105"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8259",
-      "title": "SCP-8259",
-      "alternateTitle": "The Afanc",
-      "rating": 14,
-      "createdAt": "2025-12-06T10:13:41.000Z",
-      "tags": [
+        "absurdism",
         "alive",
-        "animal",
-        "aquatic",
         "black-comedy",
-        "chaos-on-the-monolith",
+        "body-horror",
         "comedy",
         "euclid",
-        "folklore-dept",
-        "from-120s-archives",
-        "sapient",
-        "scp"
+        "historical",
+        "horror",
+        "humanoid",
+        "murder-monster",
+        "pentagram",
+        "political",
+        "predatory",
+        "psychological-horror",
+        "reanimation",
+        "scp",
+        "unusual-incidents-unit"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8259/Betws-y-coed_o'r_awyr_-_aerial_view_of_Betws-y-coed,_Gwynedd,_Wales_27.jpg",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9776/George%20Washington%20Fleshgait.jpg",
       "authors": [
-        "vilsolad"
+        "CRAt26"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6040",
+      "title": "SCP-6040",
+      "alternateTitle": "Cat Warbler",
+      "rating": 15,
+      "createdAt": "2021-05-27T07:34:18.000Z",
+      "tags": [
+        "6000",
+        "alive",
+        "animal",
+        "cephalopod",
+        "cernunnos",
+        "predatory",
+        "scp",
+        "wilsons-wildlife"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Jorako"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8903",
+      "title": "SCP-8903",
+      "alternateTitle": "The Dying Tree",
+      "rating": 4,
+      "createdAt": "2024-09-26T21:15:34.000Z",
+      "tags": [
+        "adaptive",
+        "alive",
+        "euclid",
+        "light",
+        "meteorological",
+        "plant",
+        "scp",
+        "thermal"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "EnderFender"
       ]
     }
   ]

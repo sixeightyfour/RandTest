@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:08:49.089Z",
+  "updatedAt": "2026-12-08T08:57:20.618Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,73 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9127",
-      "title": "SCP-9127",
-      "alternateTitle": "FABRICATED WORSHIP",
-      "rating": 16,
-      "createdAt": "2026-05-24T08:39:01.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9460",
+      "title": "SCP-9460",
+      "alternateTitle": "My Wooden Wings",
+      "rating": 24,
+      "createdAt": "2026-03-30T18:45:37.000Z",
       "tags": [
-        "compulsion",
-        "demon",
+        "comedy",
+        "euclid",
+        "sapient",
+        "scp",
+        "vehicle"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9460/Replica_catapult.webp",
+      "authors": [
+        "poltatherian"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6626",
+      "title": "SCP-6626",
+      "alternateTitle": "A s c e n d",
+      "rating": 17,
+      "createdAt": "2022-01-04T19:09:45.000Z",
+      "tags": [
+        "building",
+        "euclid",
+        "extradimensional",
+        "religious",
+        "scarlet-king",
+        "scp",
+        "subterranean"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6626/SCP6626.jpg",
+      "authors": [
+        "AgentAX"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7564",
+      "title": "SCP-7564",
+      "alternateTitle": "Impossible Exposure",
+      "rating": 7,
+      "createdAt": "2025-07-13T04:00:43.000Z",
+      "tags": [
+        "classiccon2025",
         "dream",
         "euclid",
         "hallucination",
-        "knowledge",
-        "musical",
-        "religious",
-        "religious-fiction",
+        "mind-affecting",
+        "phenomenon",
         "scp",
-        "sculpture",
-        "thaumaturgy"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9127/Baroque_Flute.jpg",
-      "authors": [
-        "Cookiesof"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7134",
-      "title": "SCP-7134",
-      "alternateTitle": "Born 'Neath a Lucky Star",
-      "rating": 14,
-      "createdAt": "2022-08-01T03:23:35.000Z",
-      "tags": [
-        "7000",
-        "alive",
-        "animal",
-        "intangible",
-        "keter",
-        "probability",
-        "reality-bending",
-        "sapient",
-        "scp",
-        "undervegas"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/fragment:scp-7134-1/blackwood_SCP-7000_taxidermy/medium.jpg",
-      "authors": [
-        "Pinoccappuccino"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8336",
-      "title": "SCP-8336",
-      "alternateTitle": "A Mosquito's Song",
-      "rating": 15,
-      "createdAt": "2025-07-08T18:50:45.000Z",
-      "tags": [
-        "acoustic",
-        "but-a-dream",
-        "demon",
-        "extradimensional",
-        "horror",
-        "mystery",
-        "neutralized",
-        "psychological-horror",
-        "scp"
+        "sleep",
+        "telekinetic"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "incrediblywackycat"
+        "Resolver"
       ]
     }
   ]

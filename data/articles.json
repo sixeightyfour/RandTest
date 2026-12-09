@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:57:20.618Z",
+  "updatedAt": "2026-12-09T01:30:22.676Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,63 +8,69 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9460",
-      "title": "SCP-9460",
-      "alternateTitle": "My Wooden Wings",
-      "rating": 24,
-      "createdAt": "2026-03-30T18:45:37.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8556",
+      "title": "SCP-8556",
+      "alternateTitle": "Soul Music",
+      "rating": 18,
+      "createdAt": "2025-10-26T01:38:17.000Z",
       "tags": [
-        "comedy",
-        "euclid",
-        "sapient",
-        "scp",
-        "vehicle"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9460/Replica_catapult.webp",
-      "authors": [
-        "poltatherian"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6626",
-      "title": "SCP-6626",
-      "alternateTitle": "A s c e n d",
-      "rating": 17,
-      "createdAt": "2022-01-04T19:09:45.000Z",
-      "tags": [
-        "building",
-        "euclid",
-        "extradimensional",
-        "religious",
-        "scarlet-king",
-        "scp",
-        "subterranean"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6626/SCP6626.jpg",
-      "authors": [
-        "AgentAX"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7564",
-      "title": "SCP-7564",
-      "alternateTitle": "Impossible Exposure",
-      "rating": 7,
-      "createdAt": "2025-07-13T04:00:43.000Z",
-      "tags": [
-        "classiccon2025",
-        "dream",
-        "euclid",
+        "appliance",
+        "auditory",
+        "cognitohazard",
+        "electronic",
         "hallucination",
+        "safe",
+        "scp"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Electronika-508_Video.jpg",
+      "authors": [
+        "TallShrimp"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7282",
+      "title": "SCP-7282",
+      "alternateTitle": "Advert-Eyes-Ments",
+      "rating": 16,
+      "createdAt": "2023-08-15T01:14:51.000Z",
+      "tags": [
+        "esoteric-class",
+        "medical",
+        "memetic",
         "mind-affecting",
-        "phenomenon",
+        "ocular",
         "scp",
-        "sleep",
-        "telekinetic"
+        "sensory",
+        "uncontained",
+        "visual"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Resolver"
+        "DrMindbender"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9790",
+      "title": "SCP-9790",
+      "alternateTitle": "A Heart",
+      "rating": 24,
+      "createdAt": "2025-09-20T05:00:14.000Z",
+      "tags": [
+        "9000",
+        "abnormalities",
+        "biological",
+        "children-of-the-night",
+        "esoteric-class",
+        "location",
+        "medical",
+        "mystery",
+        "nameless",
+        "scp",
+        "subterranean"
+      ],
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/9000%20-letova/20250826_140255.jpg",
+      "authors": [
+        "Letova"
       ]
     }
   ]

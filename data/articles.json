@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:56:48.491Z",
+  "updatedAt": "2026-12-12T23:29:21.822Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,64 +8,75 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6903",
-      "title": "SCP-6903",
-      "alternateTitle": "Just a Mirror",
-      "rating": 17,
-      "createdAt": "2022-03-02T17:58:36.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9812",
+      "title": "SCP-9812",
+      "alternateTitle": "Incline Thine Ear",
+      "rating": 6,
+      "createdAt": "2026-02-05T18:02:58.000Z",
       "tags": [
-        "artifact",
-        "euclid",
-        "extradimensional",
-        "portal",
-        "scp",
-        "visual"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Carl Sagan"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-5892",
-      "title": "SCP-5892",
-      "alternateTitle": "A Loyal Friend Indeed",
-      "rating": 11,
-      "createdAt": "2021-06-05T22:53:57.000Z",
-      "tags": [
-        "alive",
-        "animal",
-        "artifact",
-        "canine",
-        "photographic",
-        "reality-bending",
+        "biological",
+        "light",
+        "mind-affecting",
+        "religious",
         "safe",
         "scp"
       ],
-      "thumbnailUrl": "https://nationalpurebreddogday.com/wp-content/uploads/2015/12/Screen-Shot-2015-12-20-at-9.53.13-PM-e1450730061529.png",
+      "thumbnailUrl": "",
       "authors": [
-        "Harry F"
+        "Athabuen"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7692",
-      "title": "SCP-7692",
-      "alternateTitle": "Gifting Subs",
-      "rating": 20,
-      "createdAt": "2025-10-13T19:11:02.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-529-ko",
+      "title": "SCP-529-KO",
+      "alternateTitle": "Aluminium Man's Heart is Always Hot with Dust Explosions",
+      "rating": 11,
+      "createdAt": "2024-06-25T08:06:34.000Z",
       "tags": [
-        "euclid",
-        "extraterrestrial",
+        "cognitohazard",
+        "extradimensional",
+        "hive-mind",
         "humanoid",
-        "online",
+        "international",
+        "keter",
+        "mind-affecting",
         "sapient",
         "scp",
+        "self-repairing",
+        "spatial",
+        "swarm",
         "teleportation",
-        "unusual-incidents-unit"
+        "uncontained"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7692/subtomychannel!.png",
+      "thumbnailUrl": "http://scpkosb.wdfiles.com/local--files/draft%3Apayroy-4570-ffa5/SCP-529-KO.house",
       "authors": [
-        "DappledDaspletosaur"
+        "Payroy",
+        "fluxman"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6878",
+      "title": "SCP-6878",
+      "alternateTitle": "Art-Expon",
+      "rating": 20,
+      "createdAt": "2022-02-20T09:05:00.000Z",
+      "tags": [
+        "amorphous",
+        "artistic",
+        "cognitohazard",
+        "inscription",
+        "keter",
+        "liquid",
+        "mind-affecting",
+        "scp",
+        "sensory",
+        "transfiguration",
+        "uncontained",
+        "visual"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6878/Letter.png",
+      "authors": [
+        "Doctor Zurvan"
       ]
     }
   ]

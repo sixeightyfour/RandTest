@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:43:08.961Z",
+  "updatedAt": "2026-12-14T05:58:18.326Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,74 +8,72 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-2922-j",
-      "title": "SCP-2922-J",
-      "alternateTitle": "Notes From The Under 1.2 Final Mix Re:OSTed",
-      "rating": 14,
-      "createdAt": "2026-04-27T03:22:55.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-3822",
+      "title": "SCP-3822",
+      "alternateTitle": "Everywhere Yet Nowhere",
+      "rating": 18,
+      "createdAt": "2022-12-28T19:58:43.000Z",
       "tags": [
-        "afterlife",
-        "appliance",
-        "corbenic",
-        "electronic",
-        "euclid",
-        "joke",
-        "mind-affecting",
-        "otherworldly",
+        "ad-astra",
+        "art-exchange",
+        "ectoentropic",
+        "esoteric-class",
+        "extraterrestrial",
         "scp",
-        "telepathic",
-        "transmission"
+        "temporal",
+        "uncontained",
+        "vehicle"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "daveyoufool"
+        "AvocadoMilk"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7486",
-      "title": "SCP-7486",
-      "alternateTitle": "Merging Addictive Cube (M.A.C)",
-      "rating": 19,
-      "createdAt": "2025-05-02T22:39:09.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9197",
+      "title": "SCP-9197",
+      "alternateTitle": "What The Eye Doesn't See, The Heart Doesn't Feel",
+      "rating": 14,
+      "createdAt": "2026-03-07T20:20:11.000Z",
       "tags": [
-        "artifact",
-        "bittersweet",
-        "compulsion",
+        "cognitohazard",
+        "ethics-committee",
         "euclid",
-        "light",
+        "horror",
+        "k-class-scenario",
+        "memetic",
         "mind-affecting",
         "observational",
-        "polyhedral",
+        "psychological-horror",
         "scp",
-        "tactile",
-        "transfiguration"
+        "visual"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7486/t5sk7HR.webp",
+      "thumbnailUrl": "",
       "authors": [
-        "Ax3lLight"
+        "aninhameow"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9406",
-      "title": "SCP-9406",
-      "alternateTitle": "Geometrical Mess",
-      "rating": 18,
-      "createdAt": "2025-12-14T20:24:04.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9321",
+      "title": "SCP-9321",
+      "alternateTitle": "Man-Made Decay",
+      "rating": 23,
+      "createdAt": "2025-10-04T04:20:18.000Z",
       "tags": [
+        "9000",
         "alive",
-        "euclid",
-        "humanoid",
-        "language",
-        "mind-affecting",
-        "observational",
-        "reality-bending",
-        "sapient",
-        "scp",
-        "temporal"
+        "bleak",
+        "building",
+        "corporate",
+        "ethics-committee",
+        "location",
+        "marshall-carter-and-dark",
+        "neutralized",
+        "scp"
       ],
-      "thumbnailUrl": "https://image2url.com/images/1765818563499-5b8e98ca-6bd0-469b-b1ad-a56f7c92333b.png",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9321/IMG_2327.jpeg",
       "authors": [
-        "DJfIooo"
+        "Shirley Sterling"
       ]
     }
   ]

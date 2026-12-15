@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:58:18.326Z",
+  "updatedAt": "2026-12-15T04:12:28.216Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,72 +8,86 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-3822",
-      "title": "SCP-3822",
-      "alternateTitle": "Everywhere Yet Nowhere",
-      "rating": 18,
-      "createdAt": "2022-12-28T19:58:43.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8459",
+      "title": "SCP-8459",
+      "alternateTitle": "Yes, that SCP Foundation.",
+      "rating": 10,
+      "createdAt": "2025-08-10T12:23:52.000Z",
       "tags": [
-        "ad-astra",
-        "art-exchange",
-        "ectoentropic",
-        "esoteric-class",
-        "extraterrestrial",
+        "alternate-history",
+        "bittersweet",
+        "extradimensional",
+        "future",
+        "media",
+        "safe",
         "scp",
-        "temporal",
-        "uncontained",
-        "vehicle"
+        "temporal"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "AvocadoMilk"
+        "shiaa"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9197",
-      "title": "SCP-9197",
-      "alternateTitle": "What The Eye Doesn't See, The Heart Doesn't Feel",
-      "rating": 14,
-      "createdAt": "2026-03-07T20:20:11.000Z",
-      "tags": [
-        "cognitohazard",
-        "ethics-committee",
-        "euclid",
-        "horror",
-        "k-class-scenario",
-        "memetic",
-        "mind-affecting",
-        "observational",
-        "psychological-horror",
-        "scp",
-        "visual"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "aninhameow"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9321",
-      "title": "SCP-9321",
-      "alternateTitle": "Man-Made Decay",
+      "url": "http://scp-wiki.wikidot.com/scp-9931",
+      "title": "SCP-9931",
+      "alternateTitle": "Cretaceous Nanotubes (KNTs)",
       "rating": 23,
-      "createdAt": "2025-10-04T04:20:18.000Z",
+      "createdAt": "2025-09-20T15:00:11.000Z",
       "tags": [
         "9000",
-        "alive",
-        "bleak",
-        "building",
-        "corporate",
-        "ethics-committee",
-        "location",
-        "marshall-carter-and-dark",
-        "neutralized",
-        "scp"
+        "absurdism",
+        "aiad",
+        "dinosaur",
+        "document",
+        "electronic",
+        "entropic",
+        "historical",
+        "media",
+        "paradox",
+        "post-apocalyptic",
+        "safe",
+        "science-fiction",
+        "scp",
+        "temporal",
+        "time-travel",
+        "xenofiction"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9321/IMG_2327.jpeg",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9931/CSP-9000.png",
       "authors": [
-        "Shirley Sterling"
+        "Pinoccappuccino"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6022",
+      "title": "SCP-6022",
+      "alternateTitle": "Of Two Different Natures",
+      "rating": 20,
+      "createdAt": "2021-05-31T13:42:33.000Z",
+      "tags": [
+        "6000",
+        "alive",
+        "animal",
+        "compulsion",
+        "dream",
+        "euclid",
+        "faerie",
+        "fantasy",
+        "forest",
+        "location",
+        "memetic",
+        "microscopic",
+        "mythological",
+        "nameless",
+        "plant",
+        "scp",
+        "snake",
+        "tree",
+        "visual"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Dark_Forest.jpg",
+      "authors": [
+        "dababyconvertible"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:12:28.216Z",
+  "updatedAt": "2026-12-16T03:18:26.792Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,86 +8,79 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8459",
-      "title": "SCP-8459",
-      "alternateTitle": "Yes, that SCP Foundation.",
-      "rating": 10,
-      "createdAt": "2025-08-10T12:23:52.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7018",
+      "title": "SCP-7018",
+      "alternateTitle": "The Long Winding Road",
+      "rating": 23,
+      "createdAt": "2022-08-01T03:59:07.000Z",
       "tags": [
-        "alternate-history",
-        "bittersweet",
-        "extradimensional",
-        "future",
-        "media",
-        "safe",
+        "7000",
+        "alive",
+        "chaos-insurgency",
+        "co-authored",
+        "doctor-thereven",
+        "euclid",
+        "herman-fuller",
+        "humanoid",
+        "light",
+        "marshall-carter-and-dark",
+        "meta",
+        "reality-bending",
+        "sapient",
         "scp",
-        "temporal"
+        "serpents-hand",
+        "wandsmen"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Clarice_Brown%2C_19%2C_is_a_secretary_in_the_United_Mine_Workers_Field_Service_office_in_Charleston%2C_West_Virginia_-_NARA_-_556470.jpg",
+      "authors": [
+        "Cole 13",
+        "MetalRavioli",
+        "TopDownUnder"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-011-pt",
+      "title": "SCP-011-PT",
+      "alternateTitle": "Victoria stella",
+      "rating": 20,
+      "createdAt": "2018-10-17T06:08:07.000Z",
+      "tags": [
+        "aquatic",
+        "co-authored",
+        "euclid",
+        "international",
+        "location",
+        "memory-affecting",
+        "mind-affecting",
+        "plant",
+        "scp"
+      ],
+      "thumbnailUrl": "http://scp-int.wdfiles.com/local--files/scp-011-pt/Waterlily2.png",
+      "authors": [
+        "Silvacrest",
+        "slashannemoo",
+        "slashannemoo"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9491",
+      "title": "SCP-9491",
+      "alternateTitle": "Impaled on nails of ice",
+      "rating": 16,
+      "createdAt": "2026-01-31T04:51:45.000Z",
+      "tags": [
+        "alive",
+        "bleak",
+        "humanoid",
+        "medical",
+        "neurological",
+        "safe",
+        "sapient",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "shiaa"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9931",
-      "title": "SCP-9931",
-      "alternateTitle": "Cretaceous Nanotubes (KNTs)",
-      "rating": 23,
-      "createdAt": "2025-09-20T15:00:11.000Z",
-      "tags": [
-        "9000",
-        "absurdism",
-        "aiad",
-        "dinosaur",
-        "document",
-        "electronic",
-        "entropic",
-        "historical",
-        "media",
-        "paradox",
-        "post-apocalyptic",
-        "safe",
-        "science-fiction",
-        "scp",
-        "temporal",
-        "time-travel",
-        "xenofiction"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9931/CSP-9000.png",
-      "authors": [
-        "Pinoccappuccino"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6022",
-      "title": "SCP-6022",
-      "alternateTitle": "Of Two Different Natures",
-      "rating": 20,
-      "createdAt": "2021-05-31T13:42:33.000Z",
-      "tags": [
-        "6000",
-        "alive",
-        "animal",
-        "compulsion",
-        "dream",
-        "euclid",
-        "faerie",
-        "fantasy",
-        "forest",
-        "location",
-        "memetic",
-        "microscopic",
-        "mythological",
-        "nameless",
-        "plant",
-        "scp",
-        "snake",
-        "tree",
-        "visual"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Dark_Forest.jpg",
-      "authors": [
-        "dababyconvertible"
+        "Zyde"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:18:26.792Z",
+  "updatedAt": "2026-12-16T18:30:19.758Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,79 +8,75 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7018",
-      "title": "SCP-7018",
-      "alternateTitle": "The Long Winding Road",
+      "url": "http://scp-wiki.wikidot.com/scp-8267",
+      "title": "SCP-8267",
+      "alternateTitle": "Area-85",
       "rating": 23,
-      "createdAt": "2022-08-01T03:59:07.000Z",
-      "tags": [
-        "7000",
-        "alive",
-        "chaos-insurgency",
-        "co-authored",
-        "doctor-thereven",
-        "euclid",
-        "herman-fuller",
-        "humanoid",
-        "light",
-        "marshall-carter-and-dark",
-        "meta",
-        "reality-bending",
-        "sapient",
-        "scp",
-        "serpents-hand",
-        "wandsmen"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Clarice_Brown%2C_19%2C_is_a_secretary_in_the_United_Mine_Workers_Field_Service_office_in_Charleston%2C_West_Virginia_-_NARA_-_556470.jpg",
-      "authors": [
-        "Cole 13",
-        "MetalRavioli",
-        "TopDownUnder"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-011-pt",
-      "title": "SCP-011-PT",
-      "alternateTitle": "Victoria stella",
-      "rating": 20,
-      "createdAt": "2018-10-17T06:08:07.000Z",
+      "createdAt": "2025-07-13T04:01:21.000Z",
       "tags": [
         "aquatic",
-        "co-authored",
-        "euclid",
-        "international",
-        "location",
-        "memory-affecting",
-        "mind-affecting",
-        "plant",
-        "scp"
-      ],
-      "thumbnailUrl": "http://scp-int.wdfiles.com/local--files/scp-011-pt/Waterlily2.png",
-      "authors": [
-        "Silvacrest",
-        "slashannemoo",
-        "slashannemoo"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9491",
-      "title": "SCP-9491",
-      "alternateTitle": "Impaled on nails of ice",
-      "rating": 16,
-      "createdAt": "2026-01-31T04:51:45.000Z",
-      "tags": [
-        "alive",
-        "bleak",
-        "humanoid",
-        "medical",
-        "neurological",
+        "artifact",
+        "body-horror",
+        "cadaver",
+        "cephalopod",
+        "chemical",
+        "classiccon2025",
+        "fish",
+        "horror",
+        "mystery",
+        "reanimation",
         "safe",
-        "sapient",
-        "scp"
+        "scp",
+        "transfiguration"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Zyde"
+        "Inertia_comrade"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9790",
+      "title": "SCP-9790",
+      "alternateTitle": "A Heart",
+      "rating": 24,
+      "createdAt": "2025-09-20T05:00:14.000Z",
+      "tags": [
+        "9000",
+        "abnormalities",
+        "biological",
+        "children-of-the-night",
+        "esoteric-class",
+        "location",
+        "medical",
+        "mystery",
+        "nameless",
+        "scp",
+        "subterranean"
+      ],
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/9000%20-letova/20250826_140255.jpg",
+      "authors": [
+        "Letova"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8119",
+      "title": "SCP-8119",
+      "alternateTitle": "Lies Behind the Lens",
+      "rating": 23,
+      "createdAt": "2024-08-19T19:16:09.000Z",
+      "tags": [
+        "are-we-cool-yet",
+        "doctor-kondraki",
+        "photographic",
+        "safe",
+        "scp",
+        "telepathic",
+        "tool",
+        "visual"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-8119/Nikon_F_Cameras.webp",
+      "authors": [
+        "ClaudeHinton"
       ]
     }
   ]

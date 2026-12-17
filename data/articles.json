@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:44:32.452Z",
+  "updatedAt": "2026-12-17T20:07:16.585Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,62 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9610",
-      "title": "SCP-9610",
-      "alternateTitle": "Afternolife",
-      "rating": 20,
-      "createdAt": "2025-09-21T06:59:32.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6321",
+      "title": "SCP-6321",
+      "alternateTitle": "The Talking Piano",
+      "rating": 13,
+      "createdAt": "2022-02-04T21:08:26.000Z",
       "tags": [
-        "9000",
-        "afterlife",
-        "extradimensional",
-        "fantasy",
-        "ghost",
-        "keter",
-        "mind-affecting",
+        "acoustic",
+        "artifact",
+        "autonomous",
+        "euclid",
+        "inscription",
+        "musical",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Hufor"
+        "DrMegsMarvelle"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8613",
-      "title": "SCP-8613",
-      "alternateTitle": "Don’t Take Me to the Impound",
-      "rating": 13,
-      "createdAt": "2026-03-22T02:24:22.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-1994-ko",
+      "title": "SCP-1994-KO",
+      "alternateTitle": "My Death Shall Be Your Life",
+      "rating": 12,
+      "createdAt": "2022-12-16T16:31:44.000Z",
       "tags": [
-        "autonomous",
-        "euclid",
-        "sapient",
+        "cadaver",
+        "insect",
+        "international",
+        "parasitic",
         "scp",
-        "vehicle"
+        "ticonderoga"
       ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/2002_Pontiac_Firebird_Trans_Am_WS6.JPG",
+      "thumbnailUrl": "",
       "authors": [
-        "Daedaelus"
+        "ssoda",
+        "fluxman"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6395",
-      "title": "SCP-6395",
-      "alternateTitle": "Thoughts are Overrated",
-      "rating": 20,
-      "createdAt": "2022-04-18T21:12:52.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9149",
+      "title": "SCP-9149",
+      "alternateTitle": "They Always Said His Holiday Spirit Was Contagious",
+      "rating": 15,
+      "createdAt": "2025-12-19T14:04:56.000Z",
       "tags": [
-        "alive",
+        "biohazard",
+        "biological",
+        "christmas",
         "euclid",
-        "hive-mind",
-        "humanoid",
         "mind-affecting",
-        "sapient",
-        "scp"
+        "scp",
+        "virus"
       ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bulgaria-Ardino-01.jpg",
+      "thumbnailUrl": "",
       "authors": [
-        "Ruskied"
+        "Budwave34"
       ]
     }
   ]

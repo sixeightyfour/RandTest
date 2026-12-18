@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:30:09.461Z",
+  "updatedAt": "2026-12-18T20:13:26.605Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,66 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-2618",
-      "title": "SCP-2618",
-      "alternateTitle": "This Is How Confidentiality Works, Right?",
-      "rating": 18,
-      "createdAt": "2016-08-05T04:45:31.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8481",
+      "title": "SCP-8481",
+      "alternateTitle": "Our Little Box O’ Bones",
+      "rating": 14,
+      "createdAt": "2025-08-15T22:21:43.000Z",
       "tags": [
-        "electrical",
-        "extradimensional",
+        "biological",
+        "cadaver",
         "safe",
         "scp",
-        "teleportation"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2618/warpwand.png",
-      "authors": [
-        "Mf99k"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-801",
-      "title": "SCP-801",
-      "alternateTitle": "Seven Furs",
-      "rating": 24,
-      "createdAt": "2009-02-04T14:54:11.000Z",
-      "tags": [
-        "clothing",
-        "euclid",
-        "scp",
-        "transfiguration"
+        "skeletal"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "ProfSnider"
+        "mapleshrub"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-755-ko",
-      "title": "SCP-755-KO",
-      "alternateTitle": "Learn all the technology and knowledge you want; there are Other Important Things",
-      "rating": 15,
-      "createdAt": "2022-11-23T15:48:41.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-4105",
+      "title": "SCP-4105",
+      "alternateTitle": "They Came From the River",
+      "rating": 24,
+      "createdAt": "2018-09-17T01:21:28.000Z",
       "tags": [
-        "antimemetic",
-        "extremity",
+        "aquatic",
+        "autonomous",
+        "historical",
         "hostile",
-        "intangible",
-        "international",
-        "k-class-scenario",
-        "language",
-        "memetic",
-        "memory-affecting",
-        "neutralized",
-        "scp",
-        "transfiguration",
-        "uncontained",
-        "weapon"
+        "humanoid",
+        "keter",
+        "location",
+        "scp"
       ],
-      "thumbnailUrl": "http://scpko.wdfiles.com/local--files/scp-755-ko/hand.png",
+      "thumbnailUrl": "",
       "authors": [
-        "ProfoundAbyss",
-        "fluxman"
+        "Quynine"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-144-pt",
+      "title": "SCP-144-PT",
+      "alternateTitle": "Collection of Jars",
+      "rating": 10,
+      "createdAt": "2025-12-15T16:40:10.000Z",
+      "tags": [
+        "archaeological",
+        "ectoentropic",
+        "historical",
+        "inscription",
+        "international",
+        "safe",
+        "scp",
+        "sculpture",
+        "thaumaturgy"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "22o9L",
+        "22o9L"
       ]
     }
   ]

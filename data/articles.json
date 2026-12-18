@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:07:16.585Z",
+  "updatedAt": "2026-12-18T03:06:33.180Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,63 +8,79 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6321",
-      "title": "SCP-6321",
-      "alternateTitle": "The Talking Piano",
-      "rating": 13,
-      "createdAt": "2022-02-04T21:08:26.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9198",
+      "title": "SCP-9198",
+      "alternateTitle": "The Cold Below",
+      "rating": 23,
+      "createdAt": "2025-12-30T03:01:26.000Z",
       "tags": [
-        "acoustic",
-        "artifact",
-        "autonomous",
-        "euclid",
-        "inscription",
-        "musical",
-        "scp"
+        "alive",
+        "global-occult-coalition",
+        "hive-mind",
+        "k-class-scenario",
+        "keter",
+        "meta",
+        "metamorphic",
+        "meteorological",
+        "pentagram",
+        "reanimation",
+        "scp",
+        "skeletal",
+        "thermal"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/fragment:scp-9198-0/montreal.jpg",
       "authors": [
-        "DrMegsMarvelle"
+        "SleepyProto"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-1994-ko",
-      "title": "SCP-1994-KO",
-      "alternateTitle": "My Death Shall Be Your Life",
-      "rating": 12,
-      "createdAt": "2022-12-16T16:31:44.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-zh-424",
+      "title": "SCP-ZH-424",
+      "alternateTitle": "S.P.I.R.I.T.",
+      "rating": 7,
+      "createdAt": "2023-08-09T17:00:06.000Z",
       "tags": [
-        "cadaver",
-        "insect",
+        "electrical",
+        "extradimensional",
+        "ghost",
         "international",
-        "parasitic",
+        "light",
+        "lorecon2023",
+        "plant",
+        "portal",
+        "safe",
         "scp",
-        "ticonderoga"
+        "species",
+        "telepathic"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "ssoda",
-        "fluxman"
+        "Edward_Knave",
+        "Edward_Knave"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9149",
-      "title": "SCP-9149",
-      "alternateTitle": "They Always Said His Holiday Spirit Was Contagious",
-      "rating": 15,
-      "createdAt": "2025-12-19T14:04:56.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-356",
+      "title": "SCP-USA64-356",
+      "alternateTitle": "Figures on the Shore",
+      "rating": 23,
+      "createdAt": "2025-01-09T13:49:50.000Z",
       "tags": [
-        "biohazard",
-        "biological",
-        "christmas",
-        "euclid",
+        "art-exchange",
+        "bleak",
+        "classless",
+        "compulsion",
+        "horror",
+        "humanoid",
         "mind-affecting",
+        "nocturnal",
         "scp",
-        "virus"
+        "self-replicating",
+        "teleportation"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "http://scp-wiki.wikidot.com/local--files/scp-356/dbtw.png",
       "authors": [
-        "Budwave34"
+        "SynthPanda_"
       ]
     }
   ]

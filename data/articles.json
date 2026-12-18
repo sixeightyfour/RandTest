@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:06:33.180Z",
+  "updatedAt": "2026-12-18T14:30:09.461Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,79 +8,66 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9198",
-      "title": "SCP-9198",
-      "alternateTitle": "The Cold Below",
-      "rating": 23,
-      "createdAt": "2025-12-30T03:01:26.000Z",
-      "tags": [
-        "alive",
-        "global-occult-coalition",
-        "hive-mind",
-        "k-class-scenario",
-        "keter",
-        "meta",
-        "metamorphic",
-        "meteorological",
-        "pentagram",
-        "reanimation",
-        "scp",
-        "skeletal",
-        "thermal"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/fragment:scp-9198-0/montreal.jpg",
-      "authors": [
-        "SleepyProto"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-zh-424",
-      "title": "SCP-ZH-424",
-      "alternateTitle": "S.P.I.R.I.T.",
-      "rating": 7,
-      "createdAt": "2023-08-09T17:00:06.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-2618",
+      "title": "SCP-2618",
+      "alternateTitle": "This Is How Confidentiality Works, Right?",
+      "rating": 18,
+      "createdAt": "2016-08-05T04:45:31.000Z",
       "tags": [
         "electrical",
         "extradimensional",
-        "ghost",
-        "international",
-        "light",
-        "lorecon2023",
-        "plant",
-        "portal",
         "safe",
         "scp",
-        "species",
-        "telepathic"
+        "teleportation"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-2618/warpwand.png",
       "authors": [
-        "Edward_Knave",
-        "Edward_Knave"
+        "Mf99k"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-356",
-      "title": "SCP-USA64-356",
-      "alternateTitle": "Figures on the Shore",
-      "rating": 23,
-      "createdAt": "2025-01-09T13:49:50.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-801",
+      "title": "SCP-801",
+      "alternateTitle": "Seven Furs",
+      "rating": 24,
+      "createdAt": "2009-02-04T14:54:11.000Z",
       "tags": [
-        "art-exchange",
-        "bleak",
-        "classless",
-        "compulsion",
-        "horror",
-        "humanoid",
-        "mind-affecting",
-        "nocturnal",
+        "clothing",
+        "euclid",
         "scp",
-        "self-replicating",
-        "teleportation"
+        "transfiguration"
       ],
-      "thumbnailUrl": "http://scp-wiki.wikidot.com/local--files/scp-356/dbtw.png",
+      "thumbnailUrl": "",
       "authors": [
-        "SynthPanda_"
+        "ProfSnider"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-755-ko",
+      "title": "SCP-755-KO",
+      "alternateTitle": "Learn all the technology and knowledge you want; there are Other Important Things",
+      "rating": 15,
+      "createdAt": "2022-11-23T15:48:41.000Z",
+      "tags": [
+        "antimemetic",
+        "extremity",
+        "hostile",
+        "intangible",
+        "international",
+        "k-class-scenario",
+        "language",
+        "memetic",
+        "memory-affecting",
+        "neutralized",
+        "scp",
+        "transfiguration",
+        "uncontained",
+        "weapon"
+      ],
+      "thumbnailUrl": "http://scpko.wdfiles.com/local--files/scp-755-ko/hand.png",
+      "authors": [
+        "ProfoundAbyss",
+        "fluxman"
       ]
     }
   ]

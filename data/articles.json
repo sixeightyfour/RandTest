@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:13:26.605Z",
+  "updatedAt": "2026-12-19T03:00:25.717Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8481",
-      "title": "SCP-8481",
-      "alternateTitle": "Our Little Box O’ Bones",
-      "rating": 14,
-      "createdAt": "2025-08-15T22:21:43.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8220",
+      "title": "SCP-8220",
+      "alternateTitle": "For Your Birthday",
+      "rating": 12,
+      "createdAt": "2024-04-14T18:51:36.000Z",
       "tags": [
-        "biological",
-        "cadaver",
+        "food",
+        "inscription",
+        "language",
+        "rewritable",
         "safe",
         "scp",
-        "skeletal"
+        "self-repairing",
+        "telepathic"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://live.staticflickr.com/49/149731833_030f2608a2_o.jpg",
       "authors": [
-        "mapleshrub"
+        "Zenobiyl"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-4105",
-      "title": "SCP-4105",
-      "alternateTitle": "They Came From the River",
-      "rating": 24,
-      "createdAt": "2018-09-17T01:21:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-5892",
+      "title": "SCP-5892",
+      "alternateTitle": "A Loyal Friend Indeed",
+      "rating": 11,
+      "createdAt": "2021-06-05T22:53:57.000Z",
       "tags": [
-        "aquatic",
-        "autonomous",
-        "historical",
-        "hostile",
-        "humanoid",
-        "keter",
-        "location",
+        "alive",
+        "animal",
+        "artifact",
+        "canine",
+        "photographic",
+        "reality-bending",
+        "safe",
         "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://nationalpurebreddogday.com/wp-content/uploads/2015/12/Screen-Shot-2015-12-20-at-9.53.13-PM-e1450730061529.png",
       "authors": [
-        "Quynine"
+        "Harry F"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-144-pt",
-      "title": "SCP-144-PT",
-      "alternateTitle": "Collection of Jars",
+      "url": "http://scp-wiki.wikidot.com/scp-7675",
+      "title": "SCP-7675",
+      "alternateTitle": "An Instigator",
       "rating": 10,
-      "createdAt": "2025-12-15T16:40:10.000Z",
+      "createdAt": "2023-10-18T19:01:22.000Z",
       "tags": [
-        "archaeological",
-        "ectoentropic",
-        "historical",
-        "inscription",
-        "international",
+        "artifact",
+        "empathic",
         "safe",
         "scp",
-        "sculpture",
-        "thaumaturgy"
+        "transfiguration"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "22o9L",
-        "22o9L"
+        "good_vibrations"
       ]
     }
   ]

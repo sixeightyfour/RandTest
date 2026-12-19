@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:41:45.000Z",
+  "updatedAt": "2026-12-19T19:25:21.215Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,77 +8,70 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-210-de",
-      "title": "SCP-210-DE",
-      "alternateTitle": "Hatch Banquet",
-      "rating": 6,
-      "createdAt": "2023-10-08T14:44:18.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7258",
+      "title": "SCP-7258",
+      "alternateTitle": "Corn, Corn, and More Corn.",
+      "rating": 21,
+      "createdAt": "2023-12-11T18:24:28.000Z",
       "tags": [
-        "alive",
-        "ambrose-restaurant",
-        "animal",
-        "bird",
-        "crustacean",
         "euclid",
-        "international",
-        "metamorphic",
-        "predatory",
-        "reproductive",
+        "extradimensional",
+        "geological",
+        "hostile",
+        "humanoid",
+        "indestructible",
+        "location",
+        "plant",
         "scp",
-        "species"
+        "sculpture",
+        "visual"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cornfield_pennYan.jpg",
+      "authors": [
+        "Onyx117"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7659",
+      "title": "SCP-7659",
+      "alternateTitle": "The Workplace Crab Bucket",
+      "rating": 17,
+      "createdAt": "2025-07-13T02:05:37.000Z",
+      "tags": [
+        "anomalous-event",
+        "cadaver",
+        "classiccon2025",
+        "corporate",
+        "horror",
+        "humanoid",
+        "neutralized",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Karpfisch",
-        "Karpfisch"
+        "Dr Moned"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8565",
-      "title": "SCP-8565",
-      "alternateTitle": "I can kick that can",
-      "rating": 13,
-      "createdAt": "2026-05-16T16:17:12.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8223",
+      "title": "SCP-8223",
+      "alternateTitle": "The Serpent of the Strait",
+      "rating": 22,
+      "createdAt": "2025-08-10T00:33:06.000Z",
       "tags": [
-        "addictive",
-        "alive",
-        "artifact",
-        "compulsion",
-        "game",
-        "hive-mind",
-        "humanoid",
-        "keter",
-        "mind-affecting",
-        "ritual",
-        "scp",
-        "sport",
-        "sportscon2026"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8565/Myimage.jpg",
-      "authors": [
-        "Ironpaw"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-pl-180",
-      "title": "SCP-PL-180",
-      "alternateTitle": "Those who embark with us",
-      "rating": 23,
-      "createdAt": "2022-08-15T08:15:36.000Z",
-      "tags": [
-        "alive",
+        "acoustic",
         "animal",
-        "canine",
-        "international",
-        "loop",
-        "neutralized",
+        "aquatic",
+        "bleak",
+        "keter",
+        "meteorological",
         "scp",
-        "teleportation"
+        "snake",
+        "vibration"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-pl-180/Alsuq9O.webp",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8223/StraitSerpent/medium.jpg",
       "authors": [
-        "Fedorian",
-        "Douglas-MA"
+        "P4TR1CK07"
       ]
     }
   ]

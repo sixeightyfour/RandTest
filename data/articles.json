@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:55:52.907Z",
+  "updatedAt": "2026-12-20T19:41:36.902Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,61 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9360",
-      "title": "SCP-9360",
-      "alternateTitle": "Thin Air Predators",
-      "rating": 8,
-      "createdAt": "2026-03-08T20:50:40.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9667",
+      "title": "SCP-9667",
+      "alternateTitle": "Elementary, My Dear",
+      "rating": 18,
+      "createdAt": "2026-02-04T19:23:24.000Z",
       "tags": [
-        "bird",
-        "chemical",
-        "keter",
-        "predatory",
+        "alive",
+        "animal",
+        "comedy",
+        "euclid",
+        "insect",
+        "language",
+        "sapient",
         "scp",
-        "toxic"
+        "teleportation"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9667/ib48L9D.webp",
+      "authors": [
+        "Kingchicken1st"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-079-it",
+      "title": "SCP-079-IT",
+      "alternateTitle": "Locus Amoenus",
+      "rating": 15,
+      "createdAt": "2022-05-04T19:02:43.000Z",
+      "tags": [
+        "adaptive",
+        "city",
+        "computer",
+        "electronic",
+        "historical",
+        "international",
+        "online",
+        "reality-bending",
+        "safe",
+        "scp",
+        "spatial",
+        "temporal"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-079-it/oli.webp",
+      "authors": [
+        "ProcastinationTime",
+        "Siddartha Alonne"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7740",
+      "title": "SCP-7740",
+      "alternateTitle": "Royal Radio",
+      "rating": 23,
+      "createdAt": "2023-03-11T20:56:23.000Z",
+      "tags": [
+        "esoteric-class",
+        "scp",
+        "transmission"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Barry Bones"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-055-ko-j",
-      "title": "SCP-055-KO-J",
-      "alternateTitle": "Is this a Report or an Improv Skit?",
-      "rating": 21,
-      "createdAt": "2024-01-05T09:34:59.000Z",
-      "tags": [
-        "classless",
-        "doctor-scranton",
-        "international",
-        "joke",
-        "meta",
-        "scp",
-        "self-keeping-secret"
-      ],
-      "thumbnailUrl": "http://scpkosb.wdfiles.com/local--files/draft%3Abangja-3-1bcb/055.png",
-      "authors": [
-        "Bangja",
-        "fluxman"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9169",
-      "title": "UE-9169",
-      "alternateTitle": "WHATDOYOUWANTFROMME",
-      "rating": 12,
-      "createdAt": "2026-05-17T02:45:46.000Z",
-      "tags": [
-        "antimemetic",
-        "classless",
-        "location",
-        "reality-bending",
-        "scp"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9169/hallway2.png",
-      "authors": [
-        "CN Productions"
+        "ESB2109"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:25:21.215Z",
+  "updatedAt": "2026-12-20T02:45:55.306Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,27 +8,41 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7258",
-      "title": "SCP-7258",
-      "alternateTitle": "Corn, Corn, and More Corn.",
-      "rating": 21,
-      "createdAt": "2023-12-11T18:24:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8284",
+      "title": "SCP-8284",
+      "alternateTitle": "You are somewhere else. I am still right here.",
+      "rating": 24,
+      "createdAt": "2025-06-05T04:22:23.000Z",
       "tags": [
-        "euclid",
-        "extradimensional",
-        "geological",
-        "hostile",
-        "humanoid",
-        "indestructible",
         "location",
-        "plant",
+        "safe",
         "scp",
-        "sculpture",
-        "visual"
+        "temporal"
       ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cornfield_pennYan.jpg",
+      "thumbnailUrl": "http://scp-wiki.wikidot.com/local--files/scp-8284/Spooky%20hall.png",
       "authors": [
-        "Onyx117"
+        "AnomalySource"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-866-ko",
+      "title": "SCP-866-KO",
+      "alternateTitle": "Ingoma, Inkhanyezi, Iculo Labokumelana",
+      "rating": 9,
+      "createdAt": "2024-01-27T22:51:38.000Z",
+      "tags": [
+        "auditory",
+        "euclid",
+        "hallucination",
+        "historical",
+        "international",
+        "loop",
+        "scp"
+      ],
+      "thumbnailUrl": "http://scpko.wdfiles.com/local--files/scp-866-ko/Ingoma_Ezulwini.jpg",
+      "authors": [
+        "ProfoundAbyss",
+        "fluxman"
       ]
     },
     {
@@ -50,28 +64,6 @@
       "thumbnailUrl": "",
       "authors": [
         "Dr Moned"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8223",
-      "title": "SCP-8223",
-      "alternateTitle": "The Serpent of the Strait",
-      "rating": 22,
-      "createdAt": "2025-08-10T00:33:06.000Z",
-      "tags": [
-        "acoustic",
-        "animal",
-        "aquatic",
-        "bleak",
-        "keter",
-        "meteorological",
-        "scp",
-        "snake",
-        "vibration"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8223/StraitSerpent/medium.jpg",
-      "authors": [
-        "P4TR1CK07"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:01:23.674Z",
+  "updatedAt": "2026-12-21T17:23:32.727Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,70 +8,71 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7367",
-      "title": "SCP-7367",
-      "alternateTitle": "The Black Plague",
-      "rating": 15,
-      "createdAt": "2025-02-26T23:15:03.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-289-de",
+      "title": "SCP-289-DE",
+      "alternateTitle": "The Great Bazoo",
+      "rating": 11,
+      "createdAt": "2023-05-10T19:48:47.000Z",
       "tags": [
-        "historical",
-        "memetic",
-        "religious",
-        "safe",
-        "sarkic",
+        "humanoid",
+        "international",
+        "keter",
+        "sapient",
         "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "http://scp-wiki-de.wdfiles.com/local--resized-images/scp-289-de/Bazoo1.jpeg/medium.jpg",
       "authors": [
-        "Captain_Wavzies"
+        "Gramlin",
+        "Karpfisch"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7651",
-      "title": "SCP-7651",
-      "alternateTitle": "Serenity Pond",
-      "rating": 10,
-      "createdAt": "2023-08-31T21:39:42.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9366",
+      "title": "SCP-9366",
+      "alternateTitle": "Is Dr. Reynolds In?",
+      "rating": 11,
+      "createdAt": "2026-04-10T16:22:58.000Z",
       "tags": [
-        "animal",
-        "antimemetic",
-        "aquatic",
-        "bird",
-        "empathic",
-        "location",
-        "mind-affecting",
-        "neurological",
-        "pentagram",
-        "remixcon2023",
+        "building",
+        "humanoid",
+        "medical",
+        "polyhedral",
         "safe",
+        "sapient",
         "scp"
       ],
-      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/new-to-life/fishpond2.png",
+      "thumbnailUrl": "https://live.staticflickr.com/4261/35346009611_6fb470d881_b.jpg",
       "authors": [
-        "New_to_life"
+        "sebsolfish"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8189",
-      "title": "SCP-8189",
-      "alternateTitle": "The Well of Life",
-      "rating": 14,
-      "createdAt": "2024-11-22T23:33:06.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6065",
+      "title": "SCP-6065",
+      "alternateTitle": "You're Doing It Wrong",
+      "rating": 13,
+      "createdAt": "2021-07-04T10:56:11.000Z",
       "tags": [
-        "biohazard",
-        "ectoentropic",
-        "extraterrestrial",
-        "memory-affecting",
-        "mind-affecting",
-        "planet",
+        "aiad",
+        "alexandra",
+        "alive",
+        "building",
+        "computer",
+        "electronic",
+        "esoteric-class",
+        "extradimensional",
+        "foundation-made",
+        "hostile",
+        "humanoid",
+        "meta",
+        "sapient",
         "scp",
-        "ticonderoga",
-        "transfiguration",
+        "temporal",
         "uncontained"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8189/Well.png",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
       "authors": [
-        "CrimsonCatGuy"
+        "ObserverSeptember"
       ]
     }
   ]

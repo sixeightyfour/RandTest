@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:41:36.902Z",
+  "updatedAt": "2026-12-21T03:01:23.674Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,67 +8,70 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9667",
-      "title": "SCP-9667",
-      "alternateTitle": "Elementary, My Dear",
-      "rating": 18,
-      "createdAt": "2026-02-04T19:23:24.000Z",
-      "tags": [
-        "alive",
-        "animal",
-        "comedy",
-        "euclid",
-        "insect",
-        "language",
-        "sapient",
-        "scp",
-        "teleportation"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9667/ib48L9D.webp",
-      "authors": [
-        "Kingchicken1st"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-079-it",
-      "title": "SCP-079-IT",
-      "alternateTitle": "Locus Amoenus",
+      "url": "http://scp-wiki.wikidot.com/scp-7367",
+      "title": "SCP-7367",
+      "alternateTitle": "The Black Plague",
       "rating": 15,
-      "createdAt": "2022-05-04T19:02:43.000Z",
+      "createdAt": "2025-02-26T23:15:03.000Z",
       "tags": [
-        "adaptive",
-        "city",
-        "computer",
-        "electronic",
         "historical",
-        "international",
-        "online",
-        "reality-bending",
+        "memetic",
+        "religious",
         "safe",
-        "scp",
-        "spatial",
-        "temporal"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-079-it/oli.webp",
-      "authors": [
-        "ProcastinationTime",
-        "Siddartha Alonne"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7740",
-      "title": "SCP-7740",
-      "alternateTitle": "Royal Radio",
-      "rating": 23,
-      "createdAt": "2023-03-11T20:56:23.000Z",
-      "tags": [
-        "esoteric-class",
-        "scp",
-        "transmission"
+        "sarkic",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "ESB2109"
+        "Captain_Wavzies"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7651",
+      "title": "SCP-7651",
+      "alternateTitle": "Serenity Pond",
+      "rating": 10,
+      "createdAt": "2023-08-31T21:39:42.000Z",
+      "tags": [
+        "animal",
+        "antimemetic",
+        "aquatic",
+        "bird",
+        "empathic",
+        "location",
+        "mind-affecting",
+        "neurological",
+        "pentagram",
+        "remixcon2023",
+        "safe",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/new-to-life/fishpond2.png",
+      "authors": [
+        "New_to_life"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8189",
+      "title": "SCP-8189",
+      "alternateTitle": "The Well of Life",
+      "rating": 14,
+      "createdAt": "2024-11-22T23:33:06.000Z",
+      "tags": [
+        "biohazard",
+        "ectoentropic",
+        "extraterrestrial",
+        "memory-affecting",
+        "mind-affecting",
+        "planet",
+        "scp",
+        "ticonderoga",
+        "transfiguration",
+        "uncontained"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8189/Well.png",
+      "authors": [
+        "CrimsonCatGuy"
       ]
     }
   ]

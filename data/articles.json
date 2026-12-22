@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:47:39.621Z",
+  "updatedAt": "2026-12-22T15:24:07.011Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,66 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7613",
-      "title": "SCP-7613",
-      "alternateTitle": "Snake < Tail",
-      "rating": 19,
-      "createdAt": "2023-10-15T19:21:02.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7519",
+      "title": "SCP-7519",
+      "alternateTitle": "rabbits will be rabbits",
+      "rating": 23,
+      "createdAt": "2024-04-08T23:12:00.000Z",
       "tags": [
-        "compulsion",
-        "concept",
+        "alive",
+        "animal",
         "esoteric-class",
-        "mind-affecting",
-        "scp",
-        "spatial",
-        "temporal"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Quicksilvers"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9494",
-      "title": "SCP-9494",
-      "alternateTitle": "Stacking The Change",
-      "rating": 20,
-      "createdAt": "2025-10-04T02:30:30.000Z",
-      "tags": [
-        "9000",
-        "euclid",
-        "fantasy",
-        "historical",
-        "rewritable",
+        "phenomenon",
+        "rabbit",
+        "reality-bending",
         "sapient",
-        "scp",
-        "structure",
-        "telekinetic",
-        "telepathic"
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Fermentating"
+        "alanthechair"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6392",
-      "title": "SCP-6392",
-      "alternateTitle": "Somebody You May Know",
-      "rating": 24,
-      "createdAt": "2024-11-06T00:13:27.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9081",
+      "title": "SCP-9081",
+      "alternateTitle": "Smoking Kills",
+      "rating": 16,
+      "createdAt": "2026-03-17T09:41:31.000Z",
       "tags": [
-        "asci",
-        "esoteric-class",
-        "mystery",
-        "nobody",
-        "raisa",
-        "scp",
-        "the-administrator"
+        "addictive",
+        "artifact",
+        "factory",
+        "keter",
+        "medical",
+        "reality-bending",
+        "scp"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-6392/Germ%25C3%25A1n_Riesco%25285%2529.webp",
+      "thumbnailUrl": "",
       "authors": [
-        "Mechatroniks"
+        "SimpleRuins"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7460",
+      "title": "SCP-7460",
+      "alternateTitle": "Emperor Of The Puppetshow",
+      "rating": 23,
+      "createdAt": "2023-10-07T16:47:32.000Z",
+      "tags": [
+        "dream",
+        "keter",
+        "nightfall",
+        "rewritable",
+        "scp",
+        "sleep",
+        "transfiguration",
+        "uncontained"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "BitOddInnit"
       ]
     }
   ]

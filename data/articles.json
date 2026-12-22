@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:24:07.011Z",
+  "updatedAt": "2026-12-22T21:09:49.342Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,77 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7519",
-      "title": "SCP-7519",
-      "alternateTitle": "rabbits will be rabbits",
-      "rating": 23,
-      "createdAt": "2024-04-08T23:12:00.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-es-363",
+      "title": "SCP-ES-363",
+      "alternateTitle": "",
+      "rating": 17,
+      "createdAt": "2026-04-26T09:15:19.000Z",
       "tags": [
         "alive",
-        "animal",
-        "esoteric-class",
-        "phenomenon",
-        "rabbit",
-        "reality-bending",
+        "biohazard",
+        "butterfly",
+        "humanoid",
+        "international",
+        "neutralized",
         "sapient",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "alanthechair"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9081",
-      "title": "SCP-9081",
-      "alternateTitle": "Smoking Kills",
-      "rating": 16,
-      "createdAt": "2026-03-17T09:41:31.000Z",
-      "tags": [
-        "addictive",
-        "artifact",
-        "factory",
-        "keter",
-        "medical",
-        "reality-bending",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "SimpleRuins"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7460",
-      "title": "SCP-7460",
-      "alternateTitle": "Emperor Of The Puppetshow",
-      "rating": 23,
-      "createdAt": "2023-10-07T16:47:32.000Z",
-      "tags": [
-        "dream",
-        "keter",
-        "nightfall",
-        "rewritable",
         "scp",
-        "sleep",
-        "transfiguration",
-        "uncontained"
+        "transfiguration"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "BitOddInnit"
+        "Zhatt",
+        "InesOrunya"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7624",
+      "title": "SCP-7624",
+      "alternateTitle": "Beyond Time Bazaar",
+      "rating": 13,
+      "createdAt": "2023-08-20T00:30:59.000Z",
+      "tags": [
+        "apocalyptic",
+        "euclid",
+        "exchange",
+        "extradimensional",
+        "fantasy",
+        "immobile",
+        "indestructible",
+        "otherworldly",
+        "paradox",
+        "portal",
+        "scp",
+        "spatial",
+        "temporal",
+        "time-travel"
+      ],
+      "thumbnailUrl": "http://scp-wiki.wikidot.com/local--files/scp-7624/SCP-xXXX-a",
+      "authors": [
+        "korgis"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9181",
+      "title": "SCP-9181",
+      "alternateTitle": "It Swells, It Grows",
+      "rating": 16,
+      "createdAt": "2026-03-24T15:46:13.000Z",
+      "tags": [
+        "airborne",
+        "alive",
+        "animal",
+        "aquatic",
+        "cephalopod",
+        "euclid",
+        "indestructible",
+        "island",
+        "scp",
+        "self-repairing",
+        "transfiguration"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Tallstar513"
       ]
     }
   ]

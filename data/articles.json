@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:23:32.727Z",
+  "updatedAt": "2026-12-22T04:47:39.621Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,71 +8,66 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-289-de",
-      "title": "SCP-289-DE",
-      "alternateTitle": "The Great Bazoo",
-      "rating": 11,
-      "createdAt": "2023-05-10T19:48:47.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7613",
+      "title": "SCP-7613",
+      "alternateTitle": "Snake < Tail",
+      "rating": 19,
+      "createdAt": "2023-10-15T19:21:02.000Z",
       "tags": [
-        "humanoid",
-        "international",
-        "keter",
-        "sapient",
-        "scp"
-      ],
-      "thumbnailUrl": "http://scp-wiki-de.wdfiles.com/local--resized-images/scp-289-de/Bazoo1.jpeg/medium.jpg",
-      "authors": [
-        "Gramlin",
-        "Karpfisch"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9366",
-      "title": "SCP-9366",
-      "alternateTitle": "Is Dr. Reynolds In?",
-      "rating": 11,
-      "createdAt": "2026-04-10T16:22:58.000Z",
-      "tags": [
-        "building",
-        "humanoid",
-        "medical",
-        "polyhedral",
-        "safe",
-        "sapient",
-        "scp"
-      ],
-      "thumbnailUrl": "https://live.staticflickr.com/4261/35346009611_6fb470d881_b.jpg",
-      "authors": [
-        "sebsolfish"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6065",
-      "title": "SCP-6065",
-      "alternateTitle": "You're Doing It Wrong",
-      "rating": 13,
-      "createdAt": "2021-07-04T10:56:11.000Z",
-      "tags": [
-        "aiad",
-        "alexandra",
-        "alive",
-        "building",
-        "computer",
-        "electronic",
+        "compulsion",
+        "concept",
         "esoteric-class",
-        "extradimensional",
-        "foundation-made",
-        "hostile",
-        "humanoid",
-        "meta",
+        "mind-affecting",
+        "scp",
+        "spatial",
+        "temporal"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Quicksilvers"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9494",
+      "title": "SCP-9494",
+      "alternateTitle": "Stacking The Change",
+      "rating": 20,
+      "createdAt": "2025-10-04T02:30:30.000Z",
+      "tags": [
+        "9000",
+        "euclid",
+        "fantasy",
+        "historical",
+        "rewritable",
         "sapient",
         "scp",
-        "temporal",
-        "uncontained"
+        "structure",
+        "telekinetic",
+        "telepathic"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
+      "thumbnailUrl": "",
       "authors": [
-        "ObserverSeptember"
+        "Fermentating"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6392",
+      "title": "SCP-6392",
+      "alternateTitle": "Somebody You May Know",
+      "rating": 24,
+      "createdAt": "2024-11-06T00:13:27.000Z",
+      "tags": [
+        "asci",
+        "esoteric-class",
+        "mystery",
+        "nobody",
+        "raisa",
+        "scp",
+        "the-administrator"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-6392/Germ%25C3%25A1n_Riesco%25285%2529.webp",
+      "authors": [
+        "Mechatroniks"
       ]
     }
   ]

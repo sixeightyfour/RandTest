@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:57:22.524Z",
+  "updatedAt": "2026-12-23T15:19:32.890Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,70 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-4604",
-      "title": "SCP-4604",
-      "alternateTitle": "Disillusionment",
-      "rating": 14,
-      "createdAt": "2020-11-28T21:34:39.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-3273",
+      "title": "SCP-3273",
+      "alternateTitle": "Self-Performed Brain Editing Manual",
+      "rating": 20,
+      "createdAt": "2018-03-30T23:15:21.000Z",
       "tags": [
-        "cadaver",
-        "euclid",
-        "humanoid",
-        "scp"
+        "addictive",
+        "artifact",
+        "chemical",
+        "keter",
+        "medical",
+        "neurological",
+        "scp",
+        "sensory"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "TL333s"
+        "Blibby_Blobfish"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-5961",
-      "title": "SCP-5961",
-      "alternateTitle": "Under Pressure",
-      "rating": 18,
-      "createdAt": "2022-02-06T09:03:59.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6582",
+      "title": "SCP-6582",
+      "alternateTitle": "One's Mind Is Dictated By Desires",
+      "rating": 17,
+      "createdAt": "2023-02-01T21:50:53.000Z",
       "tags": [
-        "aquatic",
-        "biohazard",
-        "co-authored",
-        "electromagnetic",
-        "fish",
-        "keter",
+        "artifact",
+        "compulsion",
+        "ethics-committee",
+        "indestructible",
+        "mind-affecting",
+        "safe",
         "scp",
-        "transfiguration",
-        "uncontained"
+        "self-repairing"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-5961/Bathyscaphe_Trieste.webp",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6582/blackdumbbellimage.png",
       "authors": [
-        "Abrethe",
-        "AvocadoMilk"
+        "galactic0"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7k-j",
-      "title": "SCP-7K-J",
-      "alternateTitle": "Upvote/Downvote Coin",
-      "rating": 24,
-      "createdAt": "2022-06-28T14:51:40.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-023-j",
+      "title": "SCP-023-J",
+      "alternateTitle": "Nothing",
+      "rating": 17,
+      "createdAt": "2026-01-25T02:03:26.000Z",
       "tags": [
-        "co-authored",
         "comedy",
-        "document",
-        "euclid",
+        "intangible",
         "joke",
-        "mathematical",
-        "meta",
+        "keter",
         "scp"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7k-j/toss.jpg",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-023-j/Empty.webp",
       "authors": [
-        "DodoDevil",
-        "Elenee FishTruck",
-        "Fishish",
-        "GremlinGroup",
-        "LORDXVNV",
-        "R4_EX",
-        "stormbreath"
+        "Future Elliotto"
       ]
     }
   ]

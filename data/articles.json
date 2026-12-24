@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:57:55.719Z",
+  "updatedAt": "2026-12-24T04:00:34.999Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,68 +8,60 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8379",
-      "title": "SCP-8379",
-      "alternateTitle": "Another Miserable Day at the Office",
-      "rating": 12,
-      "createdAt": "2025-07-13T03:42:03.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-112-arc",
+      "title": "SCP-112-ARC",
+      "alternateTitle": "Sex-Hating Sphere",
+      "rating": 10,
+      "createdAt": "2008-07-26T18:43:37.000Z",
       "tags": [
-        "bleak",
-        "classiccon2025",
-        "esoteric-class",
-        "fire-suppression-dept",
-        "horror",
-        "mind-affecting",
-        "phenomenon",
-        "science-fiction",
+        "archived",
+        "keter",
+        "oria",
+        "radioactive",
         "scp",
-        "temporal"
+        "sphere"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-8379/fsd.jpg",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-112-arc/Scp112.jpg",
       "authors": [
-        "Logarithmika"
+        "Bijhan"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6839",
-      "title": "SCP-6839",
-      "alternateTitle": "The Polar Men",
-      "rating": 14,
-      "createdAt": "2024-09-17T01:24:22.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-4625",
+      "title": "SCP-4625",
+      "alternateTitle": "Oizys' Hope",
+      "rating": 23,
+      "createdAt": "2020-03-27T09:36:49.000Z",
       "tags": [
-        "children-of-the-night",
         "euclid",
         "humanoid",
-        "metamorphic",
         "obskura",
-        "sapient",
-        "scp",
-        "species"
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Baronjoe"
+        "IronDruid"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-2382",
-      "title": "SCP-2382",
-      "alternateTitle": "The Queen's Gallery",
-      "rating": 16,
-      "createdAt": "2014-02-08T11:04:17.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-4324",
+      "title": "SCP-4324",
+      "alternateTitle": "Saint Torben the Strange",
+      "rating": 11,
+      "createdAt": "2019-01-07T20:33:52.000Z",
       "tags": [
         "artistic",
-        "extradimensional",
-        "humanoid",
+        "cognitohazard",
+        "memetic",
         "mind-affecting",
+        "religious",
         "safe",
         "scp",
-        "sleep",
-        "tactile"
+        "visual"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-4324/2CcAzjM.webp",
       "authors": [
-        "Astatine"
+        "jellybeanaime"
       ]
     }
   ]

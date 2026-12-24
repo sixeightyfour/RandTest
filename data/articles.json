@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:13:38.553Z",
+  "updatedAt": "2026-12-24T20:56:33.973Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,80 +8,76 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7381",
-      "title": "SCP-7381",
-      "alternateTitle": "Recovered Device from Jupiter",
-      "rating": 21,
-      "createdAt": "2022-07-25T05:53:01.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-494-arc",
+      "title": "SCP-494-ARC",
+      "alternateTitle": "Communication Torus",
+      "rating": 6,
+      "createdAt": "2010-03-25T19:56:18.000Z",
       "tags": [
-        "7000",
-        "alien",
-        "building",
-        "ethics-committee",
-        "illustrated",
-        "k-class-scenario",
-        "portal",
-        "probability",
-        "religious-fiction",
-        "safe",
-        "science-fiction",
-        "scp",
-        "second-hytoth",
-        "spatial",
-        "temporal",
-        "thad-xyank",
-        "weapon"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7381/eYeZrB4.webp",
-      "authors": [
-        "Ruskied"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9670",
-      "title": "SCP-9670",
-      "alternateTitle": "After the Flood",
-      "rating": 22,
-      "createdAt": "2026-03-20T21:18:40.000Z",
-      "tags": [
-        "animal",
-        "art-exchange",
-        "auditory",
-        "bird",
-        "bleak",
-        "cadaver",
-        "continuity-dept",
-        "keter",
-        "location",
-        "memory-affecting",
-        "mind-affecting",
-        "phenomenon",
-        "plant",
-        "political",
-        "scp",
-        "transfiguration"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9670/olivebranches.webp",
-      "authors": [
-        "UNCGriffin"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-801-ko",
-      "title": "SCP-801-KO",
-      "alternateTitle": "Wasabi",
-      "rating": 11,
-      "createdAt": "2024-03-28T14:04:57.000Z",
-      "tags": [
+        "airborne",
+        "archived",
+        "autonomous",
+        "ectoentropic",
         "euclid",
-        "infohazard",
-        "international",
+        "light",
+        "liquid",
+        "safe",
         "scp"
       ],
-      "thumbnailUrl": "http://scpko.wdfiles.com/local--files/scp-801-ko/%EB%AF%B8%EC%A7%80%EC%A0%95.png",
+      "thumbnailUrl": "",
       "authors": [
-        "Bangja",
-        "fluxman"
+        "Unknown Author"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-cn-757",
+      "title": "SCP-CN-757",
+      "alternateTitle": "Tiny World",
+      "rating": 15,
+      "createdAt": "2022-06-12T00:01:52.000Z",
+      "tags": [
+        "antimemetic",
+        "building",
+        "computer",
+        "game",
+        "international",
+        "keter",
+        "memory-affecting",
+        "scp",
+        "telepathic"
+      ],
+      "thumbnailUrl": "http://scpsandboxcn.wikidot.com/local--files/breaddddd/70ceng3.png",
+      "authors": [
+        "breaddddd",
+        "tetsusquared"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6114",
+      "title": "SCP-6114",
+      "alternateTitle": "Returning to Our Roots",
+      "rating": -16,
+      "createdAt": "2022-03-18T03:39:21.000Z",
+      "tags": [
+        "departmentcon2022",
+        "doctor-thereven",
+        "euclid",
+        "humanoid",
+        "in-rewrite",
+        "metamorphic",
+        "plant",
+        "reality-bending",
+        "religious",
+        "ritual",
+        "sapient",
+        "scp",
+        "tactical-theology",
+        "telekinetic",
+        "tree"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Cole 13"
       ]
     }
   ]

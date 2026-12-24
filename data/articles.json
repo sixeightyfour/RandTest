@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:00:34.999Z",
+  "updatedAt": "2026-12-24T15:13:38.553Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,60 +8,80 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-112-arc",
-      "title": "SCP-112-ARC",
-      "alternateTitle": "Sex-Hating Sphere",
-      "rating": 10,
-      "createdAt": "2008-07-26T18:43:37.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7381",
+      "title": "SCP-7381",
+      "alternateTitle": "Recovered Device from Jupiter",
+      "rating": 21,
+      "createdAt": "2022-07-25T05:53:01.000Z",
       "tags": [
-        "archived",
-        "keter",
-        "oria",
-        "radioactive",
+        "7000",
+        "alien",
+        "building",
+        "ethics-committee",
+        "illustrated",
+        "k-class-scenario",
+        "portal",
+        "probability",
+        "religious-fiction",
+        "safe",
+        "science-fiction",
         "scp",
-        "sphere"
+        "second-hytoth",
+        "spatial",
+        "temporal",
+        "thad-xyank",
+        "weapon"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-112-arc/Scp112.jpg",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7381/eYeZrB4.webp",
       "authors": [
-        "Bijhan"
+        "Ruskied"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-4625",
-      "title": "SCP-4625",
-      "alternateTitle": "Oizys' Hope",
-      "rating": 23,
-      "createdAt": "2020-03-27T09:36:49.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9670",
+      "title": "SCP-9670",
+      "alternateTitle": "After the Flood",
+      "rating": 22,
+      "createdAt": "2026-03-20T21:18:40.000Z",
+      "tags": [
+        "animal",
+        "art-exchange",
+        "auditory",
+        "bird",
+        "bleak",
+        "cadaver",
+        "continuity-dept",
+        "keter",
+        "location",
+        "memory-affecting",
+        "mind-affecting",
+        "phenomenon",
+        "plant",
+        "political",
+        "scp",
+        "transfiguration"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9670/olivebranches.webp",
+      "authors": [
+        "UNCGriffin"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-801-ko",
+      "title": "SCP-801-KO",
+      "alternateTitle": "Wasabi",
+      "rating": 11,
+      "createdAt": "2024-03-28T14:04:57.000Z",
       "tags": [
         "euclid",
-        "humanoid",
-        "obskura",
+        "infohazard",
+        "international",
         "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "http://scpko.wdfiles.com/local--files/scp-801-ko/%EB%AF%B8%EC%A7%80%EC%A0%95.png",
       "authors": [
-        "IronDruid"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-4324",
-      "title": "SCP-4324",
-      "alternateTitle": "Saint Torben the Strange",
-      "rating": 11,
-      "createdAt": "2019-01-07T20:33:52.000Z",
-      "tags": [
-        "artistic",
-        "cognitohazard",
-        "memetic",
-        "mind-affecting",
-        "religious",
-        "safe",
-        "scp",
-        "visual"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-4324/2CcAzjM.webp",
-      "authors": [
-        "jellybeanaime"
+        "Bangja",
+        "fluxman"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:19:45.041Z",
+  "updatedAt": "2026-12-25T20:59:36.263Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,72 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-2568",
-      "title": "SCP-2568",
-      "alternateTitle": "Snap To Grid",
-      "rating": 18,
-      "createdAt": "2017-04-16T14:47:17.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8437",
+      "title": "SCP-8437",
+      "alternateTitle": "If a Tree Falls in the Forest…",
+      "rating": 21,
+      "createdAt": "2026-03-14T01:19:28.000Z",
       "tags": [
-        "game",
-        "light",
-        "radioactive",
-        "safe",
-        "scp",
-        "sphere",
-        "toy"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stainless_steel_1.4034_X46Cr13_bearing_ball_60mm_G100_removed_camera.jpg",
-      "authors": [
-        "NoraCodes"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6626",
-      "title": "SCP-6626",
-      "alternateTitle": "A s c e n d",
-      "rating": 17,
-      "createdAt": "2022-01-04T19:09:45.000Z",
-      "tags": [
-        "building",
+        "alive",
+        "bleak",
         "euclid",
-        "extradimensional",
-        "religious",
-        "scarlet-king",
-        "scp",
-        "subterranean"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6626/SCP6626.jpg",
-      "authors": [
-        "AgentAX"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9219",
-      "title": "SCP-9219",
-      "alternateTitle": "Mundane Incident",
-      "rating": 13,
-      "createdAt": "2025-12-09T16:17:14.000Z",
-      "tags": [
-        "anomalous-event",
-        "fire",
         "humanoid",
-        "neutralized",
-        "reality-bending",
+        "memory-affecting",
+        "observational",
         "sapient",
-        "scp",
-        "spatial",
-        "thermal"
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Nylo"
+        "Mister_Toasty"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-5314",
+      "title": "SCP-5314",
+      "alternateTitle": "A fungal chance",
+      "rating": 22,
+      "createdAt": "2021-04-03T20:47:03.000Z",
+      "tags": [
+        "clothing",
+        "co-authored",
+        "dental",
+        "doctor-asheworth",
+        "doctor-rivera",
+        "food",
+        "from-120s-archives",
+        "fungus",
+        "gustatory",
+        "mimetic",
+        "parasitic",
+        "ritual",
+        "safe",
+        "scp",
+        "we-meet-again"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Arcydziegiel",
+        "Silnik"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7182",
+      "title": "SCP-7182",
+      "alternateTitle": "The Morpheus Field",
+      "rating": 19,
+      "createdAt": "2024-02-27T16:31:17.000Z",
+      "tags": [
+        "keter",
+        "mind-affecting",
+        "oneiroi",
+        "scp",
+        "sleep",
+        "thaumaturgy"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "FreezerMonkey"
       ]
     }
   ]

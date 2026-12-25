@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:56:33.973Z",
+  "updatedAt": "2026-12-25T03:47:56.853Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,76 +8,70 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-494-arc",
-      "title": "SCP-494-ARC",
-      "alternateTitle": "Communication Torus",
-      "rating": 6,
-      "createdAt": "2010-03-25T19:56:18.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-002-de-j",
+      "title": "SCP-002-DE-J",
+      "alternateTitle": "Moldy Hands",
+      "rating": 4,
+      "createdAt": "2023-04-15T10:09:10.000Z",
       "tags": [
-        "airborne",
-        "archived",
-        "autonomous",
-        "ectoentropic",
-        "euclid",
-        "light",
-        "liquid",
-        "safe",
+        "antimemetic",
+        "biohazard",
+        "food",
+        "fungus",
+        "international",
+        "joke",
+        "keter",
+        "moon",
+        "parasitic",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Unknown Author"
+        "Karpfisch",
+        "Karpfisch"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-cn-757",
-      "title": "SCP-CN-757",
-      "alternateTitle": "Tiny World",
+      "url": "http://scp-wiki.wikidot.com/scp-8611",
+      "title": "SCP-8611",
+      "alternateTitle": "Communicable Isomerism",
       "rating": 15,
-      "createdAt": "2022-06-12T00:01:52.000Z",
+      "createdAt": "2025-04-14T00:43:09.000Z",
       "tags": [
-        "antimemetic",
-        "building",
-        "computer",
-        "game",
-        "international",
-        "keter",
+        "body-horror",
+        "contagion",
+        "euclid",
+        "horror",
+        "reality-bending",
+        "sarkic",
+        "scp",
+        "transfiguration"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8611/MeltedCandles.jpeg/medium.jpg",
+      "authors": [
+        "D-Barschina"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7946",
+      "title": "SCP-7946",
+      "alternateTitle": "Jerahmeel",
+      "rating": 23,
+      "createdAt": "2024-02-06T06:55:55.000Z",
+      "tags": [
+        "cadaver",
+        "euclid",
+        "extradimensional",
+        "humanoid",
+        "interactive",
+        "jewelry",
         "memory-affecting",
         "scp",
-        "telepathic"
-      ],
-      "thumbnailUrl": "http://scpsandboxcn.wikidot.com/local--files/breaddddd/70ceng3.png",
-      "authors": [
-        "breaddddd",
-        "tetsusquared"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6114",
-      "title": "SCP-6114",
-      "alternateTitle": "Returning to Our Roots",
-      "rating": -16,
-      "createdAt": "2022-03-18T03:39:21.000Z",
-      "tags": [
-        "departmentcon2022",
-        "doctor-thereven",
-        "euclid",
-        "humanoid",
-        "in-rewrite",
-        "metamorphic",
-        "plant",
-        "reality-bending",
-        "religious",
-        "ritual",
-        "sapient",
-        "scp",
-        "tactical-theology",
-        "telekinetic",
-        "tree"
+        "structure"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Cole 13"
+        "MrMeltingPoint"
       ]
     }
   ]

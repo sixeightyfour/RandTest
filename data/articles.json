@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:47:56.853Z",
+  "updatedAt": "2026-12-25T15:19:45.041Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,70 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-002-de-j",
-      "title": "SCP-002-DE-J",
-      "alternateTitle": "Moldy Hands",
-      "rating": 4,
-      "createdAt": "2023-04-15T10:09:10.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-2568",
+      "title": "SCP-2568",
+      "alternateTitle": "Snap To Grid",
+      "rating": 18,
+      "createdAt": "2017-04-16T14:47:17.000Z",
       "tags": [
-        "antimemetic",
-        "biohazard",
-        "food",
-        "fungus",
-        "international",
-        "joke",
-        "keter",
-        "moon",
-        "parasitic",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Karpfisch",
-        "Karpfisch"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8611",
-      "title": "SCP-8611",
-      "alternateTitle": "Communicable Isomerism",
-      "rating": 15,
-      "createdAt": "2025-04-14T00:43:09.000Z",
-      "tags": [
-        "body-horror",
-        "contagion",
-        "euclid",
-        "horror",
-        "reality-bending",
-        "sarkic",
+        "game",
+        "light",
+        "radioactive",
+        "safe",
         "scp",
-        "transfiguration"
+        "sphere",
+        "toy"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8611/MeltedCandles.jpeg/medium.jpg",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stainless_steel_1.4034_X46Cr13_bearing_ball_60mm_G100_removed_camera.jpg",
       "authors": [
-        "D-Barschina"
+        "NoraCodes"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7946",
-      "title": "SCP-7946",
-      "alternateTitle": "Jerahmeel",
-      "rating": 23,
-      "createdAt": "2024-02-06T06:55:55.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6626",
+      "title": "SCP-6626",
+      "alternateTitle": "A s c e n d",
+      "rating": 17,
+      "createdAt": "2022-01-04T19:09:45.000Z",
       "tags": [
-        "cadaver",
+        "building",
         "euclid",
         "extradimensional",
-        "humanoid",
-        "interactive",
-        "jewelry",
-        "memory-affecting",
+        "religious",
+        "scarlet-king",
         "scp",
-        "structure"
+        "subterranean"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6626/SCP6626.jpg",
+      "authors": [
+        "AgentAX"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9219",
+      "title": "SCP-9219",
+      "alternateTitle": "Mundane Incident",
+      "rating": 13,
+      "createdAt": "2025-12-09T16:17:14.000Z",
+      "tags": [
+        "anomalous-event",
+        "fire",
+        "humanoid",
+        "neutralized",
+        "reality-bending",
+        "sapient",
+        "scp",
+        "spatial",
+        "thermal"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "MrMeltingPoint"
+        "Nylo"
       ]
     }
   ]

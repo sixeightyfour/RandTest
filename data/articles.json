@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:59:36.263Z",
+  "updatedAt": "2026-12-26T03:45:37.228Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,72 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8437",
-      "title": "SCP-8437",
-      "alternateTitle": "If a Tree Falls in the Forest…",
-      "rating": 21,
-      "createdAt": "2026-03-14T01:19:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8143",
+      "title": "SCP-8143",
+      "alternateTitle": "The Downvote",
+      "rating": 7,
+      "createdAt": "2025-04-03T17:38:35.000Z",
       "tags": [
-        "alive",
-        "bleak",
-        "euclid",
-        "humanoid",
-        "memory-affecting",
-        "observational",
-        "sapient",
-        "scp"
+        "absurdism",
+        "apollyon",
+        "concept",
+        "historical",
+        "phenomenon",
+        "scp",
+        "transmission"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Mister_Toasty"
+        "SoulEntity"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-5314",
-      "title": "SCP-5314",
-      "alternateTitle": "A fungal chance",
+      "url": "http://scp-wiki.wikidot.com/scp-7181",
+      "title": "SCP-7181",
+      "alternateTitle": "In Absentia Ego",
+      "rating": 12,
+      "createdAt": "2024-09-02T16:59:03.000Z",
+      "tags": [
+        "electromagnetic",
+        "extradimensional",
+        "location",
+        "portal",
+        "scp",
+        "thaumiel",
+        "transmission"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Nylo"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8223",
+      "title": "SCP-8223",
+      "alternateTitle": "The Serpent of the Strait",
       "rating": 22,
-      "createdAt": "2021-04-03T20:47:03.000Z",
+      "createdAt": "2025-08-10T00:33:06.000Z",
       "tags": [
-        "clothing",
-        "co-authored",
-        "dental",
-        "doctor-asheworth",
-        "doctor-rivera",
-        "food",
-        "from-120s-archives",
-        "fungus",
-        "gustatory",
-        "mimetic",
-        "parasitic",
-        "ritual",
-        "safe",
-        "scp",
-        "we-meet-again"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Arcydziegiel",
-        "Silnik"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7182",
-      "title": "SCP-7182",
-      "alternateTitle": "The Morpheus Field",
-      "rating": 19,
-      "createdAt": "2024-02-27T16:31:17.000Z",
-      "tags": [
+        "acoustic",
+        "animal",
+        "aquatic",
+        "bleak",
         "keter",
-        "mind-affecting",
-        "oneiroi",
+        "meteorological",
         "scp",
-        "sleep",
-        "thaumaturgy"
+        "snake",
+        "vibration"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8223/StraitSerpent/medium.jpg",
       "authors": [
-        "FreezerMonkey"
+        "P4TR1CK07"
       ]
     }
   ]

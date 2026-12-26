@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:32:47.675Z",
+  "updatedAt": "2026-12-26T19:47:48.488Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,70 +8,68 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8873",
-      "title": "SCP-8873",
-      "alternateTitle": "Lament of the Land",
-      "rating": 16,
-      "createdAt": "2025-07-12T21:28:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-705-fr",
+      "title": "SCP-705-FR",
+      "alternateTitle": "Icarus Squadron",
+      "rating": 14,
+      "createdAt": "2025-01-30T21:54:07.000Z",
       "tags": [
-        "classiccon2025",
-        "mind-affecting",
-        "neurological",
-        "phenomenon",
-        "plant",
-        "political",
-        "safe",
+        "euclid",
+        "extraterrestrial",
+        "international",
+        "satellite",
         "scp",
-        "surrealism"
+        "vehicle"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8873/scp-8873.png",
+      "thumbnailUrl": "",
       "authors": [
-        "fairydoctor"
+        "Sylvelight",
+        "MasterTman2"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8565",
-      "title": "SCP-8565",
-      "alternateTitle": "I can kick that can",
-      "rating": 13,
-      "createdAt": "2026-05-16T16:17:12.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9566",
+      "title": "SCP-9566",
+      "alternateTitle": "MAN OF SAND",
+      "rating": 24,
+      "createdAt": "2026-02-08T13:05:24.000Z",
       "tags": [
-        "addictive",
-        "alive",
-        "artifact",
-        "compulsion",
-        "game",
-        "hive-mind",
+        "archaeological",
+        "autonomous",
+        "historical",
         "humanoid",
         "keter",
-        "mind-affecting",
-        "ritual",
+        "religious",
+        "sapient",
         "scp",
-        "sport",
-        "sportscon2026"
+        "self-repairing",
+        "thaumaturgy",
+        "thermal"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8565/Myimage.jpg",
+      "thumbnailUrl": "",
       "authors": [
-        "Ironpaw"
+        "opersup"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8848",
-      "title": "SCP-8848",
-      "alternateTitle": "Spacetime Conjugation Coils",
-      "rating": 12,
-      "createdAt": "2024-03-15T16:53:34.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8157",
+      "title": "SCP-8157",
+      "alternateTitle": "Arterial Collapse",
+      "rating": 19,
+      "createdAt": "2025-08-22T22:25:50.000Z",
       "tags": [
-        "artifact",
-        "ectoentropic",
-        "electromagnetic",
+        "biological",
+        "blood",
+        "cadaver",
+        "foundation-personnel",
+        "humanoid",
+        "mobile",
         "safe",
-        "scp",
-        "transmission"
+        "scp"
       ],
-      "thumbnailUrl": "http://scp-sandbox-3.wikidot.com/local--files/maxwellism/Coil_with_ferrite_core_from_dimmer.jpg",
+      "thumbnailUrl": "",
       "authors": [
-        "Dr Talcite"
+        "OCuin"
       ]
     }
   ]

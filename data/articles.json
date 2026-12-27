@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:47:48.488Z",
+  "updatedAt": "2026-12-27T03:19:17.223Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,68 +8,68 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-705-fr",
-      "title": "SCP-705-FR",
-      "alternateTitle": "Icarus Squadron",
-      "rating": 14,
-      "createdAt": "2025-01-30T21:54:07.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6971",
+      "title": "SCP-6971",
+      "alternateTitle": "Nuclearity",
+      "rating": 17,
+      "createdAt": "2022-02-19T15:55:38.000Z",
       "tags": [
-        "euclid",
-        "extraterrestrial",
-        "international",
-        "satellite",
-        "scp",
-        "vehicle"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Sylvelight",
-        "MasterTman2"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-9566",
-      "title": "SCP-9566",
-      "alternateTitle": "MAN OF SAND",
-      "rating": 24,
-      "createdAt": "2026-02-08T13:05:24.000Z",
-      "tags": [
-        "archaeological",
-        "autonomous",
-        "historical",
+        "alive",
+        "ectoentropic",
+        "electromagnetic",
+        "esoteric-class",
+        "ethics-committee",
         "humanoid",
-        "keter",
-        "religious",
+        "radioactive",
         "sapient",
         "scp",
-        "self-repairing",
-        "thaumaturgy",
-        "thermal"
+        "transmission"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6971/TrojanPlant.jpg",
       "authors": [
-        "opersup"
+        "Sirslash47"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8157",
-      "title": "SCP-8157",
-      "alternateTitle": "Arterial Collapse",
-      "rating": 19,
-      "createdAt": "2025-08-22T22:25:50.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7583",
+      "title": "SCP-7583",
+      "alternateTitle": "Every Girl is a Doll",
+      "rating": 18,
+      "createdAt": "2025-07-08T03:57:00.000Z",
       "tags": [
-        "biological",
-        "blood",
-        "cadaver",
-        "foundation-personnel",
-        "humanoid",
-        "mobile",
-        "safe",
-        "scp"
+        "child",
+        "classiccon2025",
+        "crime-fiction",
+        "euclid",
+        "horror",
+        "scp",
+        "self-repairing",
+        "teleportation",
+        "toy"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7583/doll.png",
+      "authors": [
+        "Sinking_Otter"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8659",
+      "title": "SCP-8659",
+      "alternateTitle": "Broken Colossus",
+      "rating": 16,
+      "createdAt": "2024-12-07T22:26:24.000Z",
+      "tags": [
+        "broken-god",
+        "esoteric-class",
+        "global-occult-coalition",
+        "robotic",
+        "scp",
+        "serpents-hand",
+        "uncontained"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "OCuin"
+        "Qelper"
       ]
     }
   ]

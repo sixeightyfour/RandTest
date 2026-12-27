@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:19:17.223Z",
+  "updatedAt": "2026-12-27T14:56:49.047Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,68 +8,70 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6971",
-      "title": "SCP-6971",
-      "alternateTitle": "Nuclearity",
-      "rating": 17,
-      "createdAt": "2022-02-19T15:55:38.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9192",
+      "title": "SCP-9192",
+      "alternateTitle": "A Squonk Hunt",
+      "rating": 11,
+      "createdAt": "2026-06-04T17:06:38.000Z",
       "tags": [
         "alive",
-        "ectoentropic",
-        "electromagnetic",
+        "animal",
+        "comedy",
         "esoteric-class",
-        "ethics-committee",
-        "humanoid",
-        "radioactive",
-        "sapient",
+        "euclid",
+        "heartwarming",
+        "liquid",
+        "metamorphic",
+        "mythological",
+        "observational",
+        "pig",
         "scp",
-        "transmission"
+        "species"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6971/TrojanPlant.jpg",
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Squonk_grayscale.png/960px-Squonk_grayscale.png?_=20260512155834",
       "authors": [
-        "Sirslash47"
+        "UnstableStrafe"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7583",
-      "title": "SCP-7583",
-      "alternateTitle": "Every Girl is a Doll",
-      "rating": 18,
-      "createdAt": "2025-07-08T03:57:00.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-226-de",
+      "title": "SCP-226-DE",
+      "alternateTitle": "Knight Cuddle Steel",
+      "rating": 11,
+      "createdAt": "2022-09-15T11:35:02.000Z",
       "tags": [
-        "child",
-        "classiccon2025",
-        "crime-fiction",
         "euclid",
-        "horror",
+        "international",
         "scp",
-        "self-repairing",
-        "teleportation",
         "toy"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-7583/doll.png",
+      "thumbnailUrl": "http://scp-wiki-de.wdfiles.com/local--files/scp-226-de/Loewe1.jpg",
       "authors": [
-        "Sinking_Otter"
+        "Gramlin",
+        "Karpfisch"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8659",
-      "title": "SCP-8659",
-      "alternateTitle": "Broken Colossus",
-      "rating": 16,
-      "createdAt": "2024-12-07T22:26:24.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-157-ko",
+      "title": "SCP-157-KO",
+      "alternateTitle": "No time to go to the toilet",
+      "rating": 17,
+      "createdAt": "2022-11-25T22:47:53.000Z",
       "tags": [
-        "broken-god",
-        "esoteric-class",
-        "global-occult-coalition",
-        "robotic",
+        "aquatic",
+        "extremity",
+        "fish",
+        "international",
+        "safe",
         "scp",
-        "serpents-hand",
-        "uncontained"
+        "sexual",
+        "tactile",
+        "teleportation"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scpko.wdfiles.com/local--files/scp-157-ko/guppies-3744199_1920.jpg",
       "authors": [
-        "Qelper"
+        "igangsu",
+        "fluxman"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:49:50.026Z",
+  "updatedAt": "2026-12-28T18:18:17.532Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,67 +8,61 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9665",
-      "title": "SCP-9665",
-      "alternateTitle": "Elevator Ambience.",
-      "rating": 22,
-      "createdAt": "2026-04-23T17:11:37.000Z",
-      "tags": [
-        "artistic",
-        "building",
-        "city",
-        "esoteric-class",
-        "humanoid",
-        "sapient",
-        "scp",
-        "series-0",
-        "timjc2026-unofficial"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9665/elevators.jpg",
-      "authors": [
-        "BlazingPie"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6395",
-      "title": "SCP-6395",
-      "alternateTitle": "Thoughts are Overrated",
+      "url": "http://scp-wiki.wikidot.com/scp-7512",
+      "title": "SCP-7512",
+      "alternateTitle": "A Pound of Flesh",
       "rating": 20,
-      "createdAt": "2022-04-18T21:12:52.000Z",
+      "createdAt": "2023-08-26T22:26:24.000Z",
       "tags": [
-        "alive",
-        "euclid",
-        "hive-mind",
-        "humanoid",
-        "mind-affecting",
-        "sapient",
-        "scp"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bulgaria-Ardino-01.jpg",
-      "authors": [
-        "Ruskied"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7917",
-      "title": "SCP-7917",
-      "alternateTitle": "The Worst Distance Between Two People",
-      "rating": 22,
-      "createdAt": "2022-12-07T21:57:47.000Z",
-      "tags": [
+        "biological",
         "cadaver",
-        "ettra",
-        "extraterrestrial",
-        "foundation-personnel",
-        "pending",
-        "planet",
-        "sapient",
-        "scp",
-        "teleportation"
+        "remixcon2023",
+        "safe",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "NDHeckfire"
+        "fabuIa"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-5884",
+      "title": "SCP-5884",
+      "alternateTitle": "lived",
+      "rating": 24,
+      "createdAt": "2021-03-25T02:53:12.000Z",
+      "tags": [
+        "cadaver",
+        "concept",
+        "jam-con2021",
+        "keter",
+        "reanimation",
+        "scp"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "EstrellaYoshte"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8423",
+      "title": "SCP-8423",
+      "alternateTitle": "The Genius Plague",
+      "rating": 11,
+      "createdAt": "2024-06-07T12:11:11.000Z",
+      "tags": [
+        "biohazard",
+        "contagion",
+        "euclid",
+        "fungus",
+        "mind-affecting",
+        "neurological",
+        "parasitic",
+        "scp"
+      ],
+      "thumbnailUrl": "http://scp-sandbox.wikidot.com/local--files/wiki:scp-8422/8423-Map.png",
+      "authors": [
+        "DocMart"
       ]
     }
   ]

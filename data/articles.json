@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:15:52.089Z",
+  "updatedAt": "2026-12-28T03:49:50.026Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,70 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9217",
-      "title": "SCP-9217",
-      "alternateTitle": "MYR Island",
-      "rating": 15,
-      "createdAt": "2026-01-27T04:43:28.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9665",
+      "title": "SCP-9665",
+      "alternateTitle": "Elevator Ambience.",
+      "rating": 22,
+      "createdAt": "2026-04-23T17:11:37.000Z",
       "tags": [
-        "alive",
-        "dumbcon2026-unofficial",
-        "electronic",
+        "artistic",
+        "building",
+        "city",
+        "esoteric-class",
         "humanoid",
-        "island",
-        "keter",
         "sapient",
         "scp",
-        "transfiguration"
+        "series-0",
+        "timjc2026-unofficial"
       ],
-      "thumbnailUrl": "http://lspr.wikidot.com/local--files/dumbcon/island.jpg",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9665/elevators.jpg",
       "authors": [
-        "TopDownUnder"
+        "BlazingPie"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-4787",
-      "title": "SCP-4787",
-      "alternateTitle": "The Things He Wished He'd Known",
+      "url": "http://scp-wiki.wikidot.com/scp-6395",
+      "title": "SCP-6395",
+      "alternateTitle": "Thoughts are Overrated",
       "rating": 20,
-      "createdAt": "2019-09-13T16:33:25.000Z",
+      "createdAt": "2022-04-18T21:12:52.000Z",
       "tags": [
-        "classless",
-        "location",
-        "memory-affecting",
-        "meta",
-        "scp",
-        "transfiguration"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "Mew-ltiverse"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6548",
-      "title": "SCP-6548",
-      "alternateTitle": "By the Name of Mine",
-      "rating": 18,
-      "createdAt": "2022-11-09T07:37:42.000Z",
-      "tags": [
-        "antimemetic",
-        "auditory",
-        "esterberg",
-        "homo-sapiens-sidhe",
-        "indestructible",
-        "jewelry",
-        "k-class-scenario",
-        "maria-johnston",
+        "alive",
+        "euclid",
+        "hive-mind",
+        "humanoid",
         "mind-affecting",
-        "nameless",
-        "ninth-world",
-        "safe",
+        "sapient",
         "scp"
       ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Bulgaria-Ardino-01.jpg",
+      "authors": [
+        "Ruskied"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7917",
+      "title": "SCP-7917",
+      "alternateTitle": "The Worst Distance Between Two People",
+      "rating": 22,
+      "createdAt": "2022-12-07T21:57:47.000Z",
+      "tags": [
+        "cadaver",
+        "ettra",
+        "extraterrestrial",
+        "foundation-personnel",
+        "pending",
+        "planet",
+        "sapient",
+        "scp",
+        "teleportation"
+      ],
       "thumbnailUrl": "",
       "authors": [
-        "tingfeng1999"
+        "NDHeckfire"
       ]
     }
   ]

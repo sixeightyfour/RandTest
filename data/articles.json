@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:18:17.532Z",
+  "updatedAt": "2026-12-29T05:13:57.322Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,61 +8,71 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7512",
-      "title": "SCP-7512",
-      "alternateTitle": "A Pound of Flesh",
-      "rating": 20,
-      "createdAt": "2023-08-26T22:26:24.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9029",
+      "title": "SCP-9029",
+      "alternateTitle": "Corpse Cutters",
+      "rating": 22,
+      "createdAt": "2025-10-02T17:54:49.000Z",
       "tags": [
-        "biological",
-        "cadaver",
-        "remixcon2023",
-        "safe",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "fabuIa"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-5884",
-      "title": "SCP-5884",
-      "alternateTitle": "lived",
-      "rating": 24,
-      "createdAt": "2021-03-25T02:53:12.000Z",
-      "tags": [
-        "cadaver",
-        "concept",
-        "jam-con2021",
-        "keter",
-        "reanimation",
-        "scp"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "EstrellaYoshte"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8423",
-      "title": "SCP-8423",
-      "alternateTitle": "The Genius Plague",
-      "rating": 11,
-      "createdAt": "2024-06-07T12:11:11.000Z",
-      "tags": [
-        "biohazard",
+        "9000",
+        "alive",
+        "animal",
+        "apocalyptic",
+        "body-horror",
         "contagion",
-        "euclid",
+        "esoteric-class",
         "fungus",
-        "mind-affecting",
-        "neurological",
-        "parasitic",
+        "horror",
+        "humanoid",
+        "insect",
+        "scp",
+        "species",
+        "toxic"
+      ],
+      "thumbnailUrl": "https://scp-sandbox-3.wdfiles.com/local--files/corpse-cutters/Atta_Mexicana.jpeg",
+      "authors": [
+        "UniqueName"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8659",
+      "title": "SCP-8659",
+      "alternateTitle": "Broken Colossus",
+      "rating": 16,
+      "createdAt": "2024-12-07T22:26:24.000Z",
+      "tags": [
+        "broken-god",
+        "esoteric-class",
+        "global-occult-coalition",
+        "robotic",
+        "scp",
+        "serpents-hand",
+        "uncontained"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Qelper"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-9150",
+      "title": "SCP-9150",
+      "alternateTitle": "Worn Away",
+      "rating": 11,
+      "createdAt": "2025-10-02T12:40:18.000Z",
+      "tags": [
+        "9000",
+        "esoteric-class",
+        "horror",
+        "memory-affecting",
+        "mystery",
+        "phenomenon",
+        "psychological-horror",
         "scp"
       ],
-      "thumbnailUrl": "http://scp-sandbox.wikidot.com/local--files/wiki:scp-8422/8423-Map.png",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-9150/Pharmacology.png",
       "authors": [
-        "DocMart"
+        "ZeekyBoogyDoog"
       ]
     }
   ]

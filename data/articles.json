@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:04:11.693Z",
+  "updatedAt": "2026-12-30T04:03:09.560Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,64 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7331",
-      "title": "SCP-7331",
-      "alternateTitle": "METASTASIZATION",
-      "rating": 24,
-      "createdAt": "2023-02-23T22:40:53.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8555",
+      "title": "SCP-8555",
+      "alternateTitle": "Kaleidoscope",
+      "rating": 15,
+      "createdAt": "2024-02-16T19:41:52.000Z",
       "tags": [
-        "humanoid",
-        "pending",
+        "8000",
+        "extradimensional",
+        "mind-affecting",
+        "portal",
         "reality-bending",
-        "sapient",
-        "scp",
-        "uncontained"
+        "safe",
+        "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-8555/kaleidoscope.webp",
       "authors": [
-        "Quicksilvers"
+        "Resolver"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6053",
-      "title": "SCP-6053",
-      "alternateTitle": "Dead Elysium",
-      "rating": 19,
-      "createdAt": "2021-11-12T21:35:22.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7136",
+      "title": "SCP-7136",
+      "alternateTitle": "Looking at it One Way",
+      "rating": 24,
+      "createdAt": "2023-01-21T05:36:46.000Z",
       "tags": [
+        "artistic",
         "cadaver",
+        "compulsion",
+        "immobile",
+        "safe",
+        "scp",
+        "spatial"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "DrSekora"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-5313",
+      "title": "SCP-5313",
+      "alternateTitle": "town of alma",
+      "rating": 24,
+      "createdAt": "2021-03-03T21:46:41.000Z",
+      "tags": [
+        "antimemetic",
+        "biological",
+        "chaos-insurgency",
+        "document",
         "extradimensional",
         "location",
         "portal",
         "safe",
-        "scp",
-        "serpents-hand"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "SynthPanda_"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-1516-ko",
-      "title": "SCP-1516-KO",
-      "alternateTitle": "Flower of Infinity",
-      "rating": 12,
-      "createdAt": "2022-12-23T00:18:58.000Z",
-      "tags": [
-        "artifact",
-        "historical",
-        "international",
-        "k-class-scenario",
-        "paradox",
-        "plant",
-        "safe",
         "scp"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-5313/Beach_at_Historic_Jamestown_National_Park_-_Stierch.webp",
       "authors": [
-        "Aiken Drum",
-        "fluxman"
+        "www-yahoo"
       ]
     }
   ]

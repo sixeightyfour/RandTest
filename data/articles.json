@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:39:04.040Z",
+  "updatedAt": "2026-12-30T21:43:02.141Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,77 +8,65 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-6065",
-      "title": "SCP-6065",
-      "alternateTitle": "You're Doing It Wrong",
-      "rating": 13,
-      "createdAt": "2021-07-04T10:56:11.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8681",
+      "title": "SCP-8681",
+      "alternateTitle": "Review Request on the PHLOX Highway",
+      "rating": 11,
+      "createdAt": "2025-05-26T05:54:16.000Z",
       "tags": [
-        "aiad",
-        "alexandra",
-        "alive",
-        "building",
-        "computer",
-        "electronic",
-        "esoteric-class",
+        "bureaucracy",
+        "corporate",
+        "euclid",
         "extradimensional",
         "foundation-made",
-        "hostile",
-        "humanoid",
-        "meta",
-        "sapient",
-        "scp",
-        "temporal",
-        "uncontained"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
-      "authors": [
-        "ObserverSeptember"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7467",
-      "title": "SCP-7467",
-      "alternateTitle": "\"Leuxfai, Urdalšu\"",
-      "rating": 12,
-      "createdAt": "2026-01-27T17:05:44.000Z",
-      "tags": [
-        "daevite",
-        "historical",
-        "inscription",
-        "jewelry",
-        "location",
-        "period-piece",
-        "ritual",
-        "safe",
-        "scp",
-        "thaumaturgy",
-        "transfiguration"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7467/500px-Bpt6k10470488_f433.webp",
-      "authors": [
-        "Cakoh"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8207",
-      "title": "SCP-8207",
-      "alternateTitle": "The Mysteries of Sister Lúcia",
-      "rating": 16,
-      "createdAt": "2025-05-24T07:01:43.000Z",
-      "tags": [
-        "historical",
         "intcanoncon2025",
-        "keter",
-        "mystery",
-        "political",
-        "religious",
-        "religious-fiction",
+        "science-fiction",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "CinematicDoctor"
+        "Mang Gwan"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6083",
+      "title": "SCP-6083",
+      "alternateTitle": "A Pitiable Existence",
+      "rating": 12,
+      "createdAt": "2022-01-05T14:40:40.000Z",
+      "tags": [
+        "alive",
+        "humanoid",
+        "mind-affecting",
+        "safe",
+        "sapient",
+        "scp"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "Tracque_"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-689-ko",
+      "title": "SCP-689-KO",
+      "alternateTitle": "Fangi",
+      "rating": 10,
+      "createdAt": "2024-05-06T21:08:31.000Z",
+      "tags": [
+        "appliance",
+        "co-authored",
+        "fungus",
+        "international",
+        "parasitic",
+        "safe",
+        "scp"
+      ],
+      "thumbnailUrl": "http://scp-int.wdfiles.com/local--files/scp-689-ko/fangi.jpg",
+      "authors": [
+        "quilt",
+        "Salamander724",
+        "fluxman"
       ]
     }
   ]

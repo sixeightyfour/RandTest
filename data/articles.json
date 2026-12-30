@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:03:09.560Z",
+  "updatedAt": "2026-12-30T15:39:04.040Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,65 +8,77 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-8555",
-      "title": "SCP-8555",
-      "alternateTitle": "Kaleidoscope",
-      "rating": 15,
-      "createdAt": "2024-02-16T19:41:52.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-6065",
+      "title": "SCP-6065",
+      "alternateTitle": "You're Doing It Wrong",
+      "rating": 13,
+      "createdAt": "2021-07-04T10:56:11.000Z",
       "tags": [
-        "8000",
+        "aiad",
+        "alexandra",
+        "alive",
+        "building",
+        "computer",
+        "electronic",
+        "esoteric-class",
         "extradimensional",
-        "mind-affecting",
-        "portal",
-        "reality-bending",
-        "safe",
-        "scp"
+        "foundation-made",
+        "hostile",
+        "humanoid",
+        "meta",
+        "sapient",
+        "scp",
+        "temporal",
+        "uncontained"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-8555/kaleidoscope.webp",
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
       "authors": [
-        "Resolver"
+        "ObserverSeptember"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7136",
-      "title": "SCP-7136",
-      "alternateTitle": "Looking at it One Way",
-      "rating": 24,
-      "createdAt": "2023-01-21T05:36:46.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7467",
+      "title": "SCP-7467",
+      "alternateTitle": "\"Leuxfai, Urdalšu\"",
+      "rating": 12,
+      "createdAt": "2026-01-27T17:05:44.000Z",
       "tags": [
-        "artistic",
-        "cadaver",
-        "compulsion",
-        "immobile",
+        "daevite",
+        "historical",
+        "inscription",
+        "jewelry",
+        "location",
+        "period-piece",
+        "ritual",
         "safe",
         "scp",
-        "spatial"
+        "thaumaturgy",
+        "transfiguration"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7467/500px-Bpt6k10470488_f433.webp",
+      "authors": [
+        "Cakoh"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8207",
+      "title": "SCP-8207",
+      "alternateTitle": "The Mysteries of Sister Lúcia",
+      "rating": 16,
+      "createdAt": "2025-05-24T07:01:43.000Z",
+      "tags": [
+        "historical",
+        "intcanoncon2025",
+        "keter",
+        "mystery",
+        "political",
+        "religious",
+        "religious-fiction",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "DrSekora"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-5313",
-      "title": "SCP-5313",
-      "alternateTitle": "town of alma",
-      "rating": 24,
-      "createdAt": "2021-03-03T21:46:41.000Z",
-      "tags": [
-        "antimemetic",
-        "biological",
-        "chaos-insurgency",
-        "document",
-        "extradimensional",
-        "location",
-        "portal",
-        "safe",
-        "scp"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-5313/Beach_at_Historic_Jamestown_National_Park_-_Stierch.webp",
-      "authors": [
-        "www-yahoo"
+        "CinematicDoctor"
       ]
     }
   ]

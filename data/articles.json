@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:14:32.755Z",
+  "updatedAt": "2026-12-31T15:52:12.153Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,74 +8,59 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7486",
-      "title": "SCP-7486",
-      "alternateTitle": "Merging Addictive Cube (M.A.C)",
-      "rating": 19,
-      "createdAt": "2025-05-02T22:39:09.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-3247",
+      "title": "SCP-3247",
+      "alternateTitle": "Fishing for Angels",
+      "rating": 24,
+      "createdAt": "2023-09-05T22:07:32.000Z",
       "tags": [
-        "artifact",
-        "bittersweet",
-        "compulsion",
+        "ectoentropic",
         "euclid",
-        "light",
-        "mind-affecting",
-        "observational",
-        "polyhedral",
-        "scp",
-        "tactile",
-        "transfiguration"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7486/t5sk7HR.webp",
-      "authors": [
-        "Ax3lLight"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8040",
-      "title": "SCP-8040",
-      "alternateTitle": "Diviner's Mug",
-      "rating": 23,
-      "createdAt": "2024-03-13T14:49:58.000Z",
-      "tags": [
-        "iris-thompson",
-        "predictive",
-        "safe",
-        "scp",
-        "telekinetic",
-        "tool"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-8040/cup-with-coffee.jpg",
-      "authors": [
-        "Dr Talcite"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-5473",
-      "title": "SCP-5473",
-      "alternateTitle": "Silence Is Bliss",
-      "rating": 23,
-      "createdAt": "2022-02-09T19:26:23.000Z",
-      "tags": [
-        "acoustic",
-        "alive",
-        "antimemetic",
-        "compulsion",
-        "dream",
-        "euclid",
-        "humanoid",
+        "gravity",
         "location",
-        "mind-affecting",
-        "religious",
-        "sapient",
-        "scp",
-        "sleep",
-        "transmission",
-        "uncontained"
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "torcsandantlers"
+        "Fishish",
+        "SynthPanda_"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7295",
+      "title": "SCP-7295",
+      "alternateTitle": "The 4th Floor",
+      "rating": 10,
+      "createdAt": "2024-01-03T00:34:04.000Z",
+      "tags": [
+        "safe",
+        "scp",
+        "structure"
+      ],
+      "thumbnailUrl": "",
+      "authors": [
+        "TV_Atlas"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-4458",
+      "title": "SCP-4458",
+      "alternateTitle": "jaws is gonna get ya",
+      "rating": 23,
+      "createdAt": "2019-11-20T18:47:45.000Z",
+      "tags": [
+        "euclid",
+        "fish",
+        "hostile",
+        "metamorphic",
+        "miniature",
+        "scp",
+        "shark",
+        "shark-punching-center"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-4458/JawsTheShark/medium.jpg",
+      "authors": [
+        "Omega Fallon"
       ]
     }
   ]

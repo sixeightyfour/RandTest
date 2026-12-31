@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:52:12.153Z",
+  "updatedAt": "2026-12-31T21:38:45.989Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,59 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-3247",
-      "title": "SCP-3247",
-      "alternateTitle": "Fishing for Angels",
-      "rating": 24,
-      "createdAt": "2023-09-05T22:07:32.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7214",
+      "title": "SCP-7214",
+      "alternateTitle": "Banality",
+      "rating": 23,
+      "createdAt": "2023-07-14T05:22:04.000Z",
       "tags": [
-        "ectoentropic",
-        "euclid",
-        "gravity",
-        "location",
+        "acoustic",
+        "electrical",
+        "mind-affecting",
+        "olfactory",
+        "safe",
+        "scp",
+        "transfiguration"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7214/26635166454_ee6d68ecce_b.webp",
+      "authors": [
+        "TheChunk"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6116",
+      "title": "SCP-6116",
+      "alternateTitle": "Night at the Museum",
+      "rating": 14,
+      "createdAt": "2021-07-04T03:57:35.000Z",
+      "tags": [
+        "auditory",
+        "biohazard",
+        "cognitohazard",
+        "compulsion",
+        "musical",
+        "safe",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-6116/Lidcombe_Railway_Station.jpeg/medium.jpg",
+      "authors": [
+        "finnah"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-2023-ex",
+      "title": "SCP-2023-EX",
+      "alternateTitle": "Capable Athletes",
+      "rating": 21,
+      "createdAt": "2020-06-22T02:10:57.000Z",
+      "tags": [
+        "alive",
+        "broken-masquerade",
+        "co-authored",
+        "explained",
+        "exquisite-corpse2020",
+        "humanoid",
+        "performance",
+        "reality-bending",
+        "sapient",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Fishish",
-        "SynthPanda_"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7295",
-      "title": "SCP-7295",
-      "alternateTitle": "The 4th Floor",
-      "rating": 10,
-      "createdAt": "2024-01-03T00:34:04.000Z",
-      "tags": [
-        "safe",
-        "scp",
-        "structure"
-      ],
-      "thumbnailUrl": "",
-      "authors": [
-        "TV_Atlas"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-4458",
-      "title": "SCP-4458",
-      "alternateTitle": "jaws is gonna get ya",
-      "rating": 23,
-      "createdAt": "2019-11-20T18:47:45.000Z",
-      "tags": [
-        "euclid",
-        "fish",
-        "hostile",
-        "metamorphic",
-        "miniature",
-        "scp",
-        "shark",
-        "shark-punching-center"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-4458/JawsTheShark/medium.jpg",
-      "authors": [
-        "Omega Fallon"
+        "Ethagon",
+        "Silentwatcher"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:33:19.880Z",
+  "updatedAt": "2027-01-01T16:12:45.920Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,74 +8,57 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-5568",
-      "title": "SCP-5568",
-      "alternateTitle": "What Friends Are For",
-      "rating": 21,
-      "createdAt": "2022-03-14T02:45:22.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9910",
+      "title": "SCP-9910",
+      "alternateTitle": "Dead Sea Scrolls",
+      "rating": 17,
+      "createdAt": "2026-01-10T20:48:36.000Z",
       "tags": [
-        "auditory",
+        "document",
+        "historical",
+        "religious",
+        "safe",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9910/qumran_cave.jpg",
+      "authors": [
+        "TheYeIIowDucK"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-8248",
+      "title": "SCP-8248",
+      "alternateTitle": "Words Of The Father",
+      "rating": 16,
+      "createdAt": "2025-07-07T00:16:59.000Z",
+      "tags": [
+        "classiccon2025",
         "euclid",
-        "hallucination",
         "humanoid",
-        "intangible",
+        "mystery",
         "sapient",
+        "scp"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8248/{$name}/medium.jpg",
+      "authors": [
+        "DewOnTheGrass"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-4226",
+      "title": "SCP-4226",
+      "alternateTitle": "The Spring of the Ages",
+      "rating": 22,
+      "createdAt": "2019-02-24T23:40:09.000Z",
+      "tags": [
+        "appliance",
         "scp",
-        "sensory",
-        "tactile",
-        "visual"
+        "temporal",
+        "thaumiel"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "DesertMoonGW"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6065",
-      "title": "SCP-6065",
-      "alternateTitle": "You're Doing It Wrong",
-      "rating": 13,
-      "createdAt": "2021-07-04T10:56:11.000Z",
-      "tags": [
-        "aiad",
-        "alexandra",
-        "alive",
-        "building",
-        "computer",
-        "electronic",
-        "esoteric-class",
-        "extradimensional",
-        "foundation-made",
-        "hostile",
-        "humanoid",
-        "meta",
-        "sapient",
-        "scp",
-        "temporal",
-        "uncontained"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
-      "authors": [
-        "ObserverSeptember"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-7856",
-      "title": "SCP-7856",
-      "alternateTitle": "The Little Engine That Wouldn't",
-      "rating": 19,
-      "createdAt": "2024-04-02T05:09:58.000Z",
-      "tags": [
-        "compulsion",
-        "ghost",
-        "historical",
-        "safe",
-        "scp",
-        "vehicle"
-      ],
-      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Locomotive_BR52-8177-9.jpg",
-      "authors": [
-        "MikeDiceWrites"
+        "Spinebolt"
       ]
     }
   ]

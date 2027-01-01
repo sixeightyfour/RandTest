@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:38:45.989Z",
+  "updatedAt": "2027-01-01T04:33:19.880Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,67 +8,74 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-7214",
-      "title": "SCP-7214",
-      "alternateTitle": "Banality",
-      "rating": 23,
-      "createdAt": "2023-07-14T05:22:04.000Z",
-      "tags": [
-        "acoustic",
-        "electrical",
-        "mind-affecting",
-        "olfactory",
-        "safe",
-        "scp",
-        "transfiguration"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-7214/26635166454_ee6d68ecce_b.webp",
-      "authors": [
-        "TheChunk"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-6116",
-      "title": "SCP-6116",
-      "alternateTitle": "Night at the Museum",
-      "rating": 14,
-      "createdAt": "2021-07-04T03:57:35.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-5568",
+      "title": "SCP-5568",
+      "alternateTitle": "What Friends Are For",
+      "rating": 21,
+      "createdAt": "2022-03-14T02:45:22.000Z",
       "tags": [
         "auditory",
-        "biohazard",
-        "cognitohazard",
-        "compulsion",
-        "musical",
-        "safe",
-        "scp"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-6116/Lidcombe_Railway_Station.jpeg/medium.jpg",
-      "authors": [
-        "finnah"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-2023-ex",
-      "title": "SCP-2023-EX",
-      "alternateTitle": "Capable Athletes",
-      "rating": 21,
-      "createdAt": "2020-06-22T02:10:57.000Z",
-      "tags": [
-        "alive",
-        "broken-masquerade",
-        "co-authored",
-        "explained",
-        "exquisite-corpse2020",
+        "euclid",
+        "hallucination",
         "humanoid",
-        "performance",
-        "reality-bending",
+        "intangible",
         "sapient",
-        "scp"
+        "scp",
+        "sensory",
+        "tactile",
+        "visual"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Ethagon",
-        "Silentwatcher"
+        "DesertMoonGW"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-6065",
+      "title": "SCP-6065",
+      "alternateTitle": "You're Doing It Wrong",
+      "rating": 13,
+      "createdAt": "2021-07-04T10:56:11.000Z",
+      "tags": [
+        "aiad",
+        "alexandra",
+        "alive",
+        "building",
+        "computer",
+        "electronic",
+        "esoteric-class",
+        "extradimensional",
+        "foundation-made",
+        "hostile",
+        "humanoid",
+        "meta",
+        "sapient",
+        "scp",
+        "temporal",
+        "uncontained"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-6065/redpendium.png",
+      "authors": [
+        "ObserverSeptember"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-7856",
+      "title": "SCP-7856",
+      "alternateTitle": "The Little Engine That Wouldn't",
+      "rating": 19,
+      "createdAt": "2024-04-02T05:09:58.000Z",
+      "tags": [
+        "compulsion",
+        "ghost",
+        "historical",
+        "safe",
+        "scp",
+        "vehicle"
+      ],
+      "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Locomotive_BR52-8177-9.jpg",
+      "authors": [
+        "MikeDiceWrites"
       ]
     }
   ]

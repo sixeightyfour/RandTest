@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:59:11.357Z",
+  "updatedAt": "2027-01-02T14:57:15.571Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,63 +8,67 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-242-ko",
-      "title": "SCP-242-KO",
-      "alternateTitle": "Riventry of Cataclysm",
+      "url": "http://scp-wiki.wikidot.com/scp-7857",
+      "title": "SCP-7857",
+      "alternateTitle": "Hound's Best Friend",
       "rating": 18,
-      "createdAt": "2022-11-10T00:23:52.000Z",
+      "createdAt": "2026-05-21T15:22:39.000Z",
       "tags": [
-        "humanoid",
-        "international",
-        "metafiction",
-        "narrative",
-        "pataphysics-dept",
-        "sapient",
+        "animal",
+        "animal-hospital",
+        "canine",
+        "phenomenon",
+        "reproductive",
         "scp",
-        "thaumiel",
-        "uncontained"
+        "ticonderoga"
       ],
-      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-242-ko/metalchain.webp",
+      "thumbnailUrl": "",
       "authors": [
-        "ProfoundAbyss",
-        "fluxman"
+        "DoctorLilithSophia"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9816",
-      "title": "SCP-9816",
-      "alternateTitle": "You Spin Me Right Round",
-      "rating": 21,
-      "createdAt": "2026-03-24T12:31:43.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-8977",
+      "title": "SCP-8977",
+      "alternateTitle": "People of Thūlē",
+      "rating": 14,
+      "createdAt": "2024-12-05T21:54:04.000Z",
       "tags": [
-        "appliance",
-        "black-comedy",
-        "comedy",
-        "neutralized",
+        "biological",
+        "euclid",
+        "genetic",
+        "island",
         "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Hyacinth _205"
+        "ASCII Tarot"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-112-arc",
-      "title": "SCP-112-ARC",
-      "alternateTitle": "Sex-Hating Sphere",
-      "rating": 10,
-      "createdAt": "2008-07-26T18:43:37.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-7171",
+      "title": "SCP-7171",
+      "alternateTitle": "Skywatching",
+      "rating": 23,
+      "createdAt": "2022-07-31T18:17:16.000Z",
       "tags": [
-        "archived",
+        "7000",
+        "co-authored",
+        "extraterrestrial",
+        "gravity",
+        "k-class-scenario",
         "keter",
-        "oria",
-        "radioactive",
-        "scp",
-        "sphere"
+        "meteorological",
+        "moon",
+        "planet",
+        "probability",
+        "scp"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-112-arc/Scp112.jpg",
+      "thumbnailUrl": "http://scpdsandbox.wikidot.com/local--files/collab:sirslash-abrethe-7kon/pluto.jpg",
       "authors": [
-        "Bijhan"
+        "Abrethe",
+        "Nyelo",
+        "Sirslash47"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:12:45.920Z",
+  "updatedAt": "2027-01-02T03:59:11.357Z",
   "criteria": {
     "tag": "scp",
     "ratingBelow": 25,
@@ -8,57 +8,63 @@
   },
   "articles": [
     {
-      "url": "http://scp-wiki.wikidot.com/scp-9910",
-      "title": "SCP-9910",
-      "alternateTitle": "Dead Sea Scrolls",
-      "rating": 17,
-      "createdAt": "2026-01-10T20:48:36.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-242-ko",
+      "title": "SCP-242-KO",
+      "alternateTitle": "Riventry of Cataclysm",
+      "rating": 18,
+      "createdAt": "2022-11-10T00:23:52.000Z",
       "tags": [
-        "document",
-        "historical",
-        "religious",
-        "safe",
-        "scp"
-      ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-9910/qumran_cave.jpg",
-      "authors": [
-        "TheYeIIowDucK"
-      ]
-    },
-    {
-      "url": "http://scp-wiki.wikidot.com/scp-8248",
-      "title": "SCP-8248",
-      "alternateTitle": "Words Of The Father",
-      "rating": 16,
-      "createdAt": "2025-07-07T00:16:59.000Z",
-      "tags": [
-        "classiccon2025",
-        "euclid",
         "humanoid",
-        "mystery",
+        "international",
+        "metafiction",
+        "narrative",
+        "pataphysics-dept",
         "sapient",
-        "scp"
+        "scp",
+        "thaumiel",
+        "uncontained"
       ],
-      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--resized-images/scp-8248/{$name}/medium.jpg",
+      "thumbnailUrl": "https://scp-wiki.wikidot.com/local--files/scp-242-ko/metalchain.webp",
       "authors": [
-        "DewOnTheGrass"
+        "ProfoundAbyss",
+        "fluxman"
       ]
     },
     {
-      "url": "http://scp-wiki.wikidot.com/scp-4226",
-      "title": "SCP-4226",
-      "alternateTitle": "The Spring of the Ages",
-      "rating": 22,
-      "createdAt": "2019-02-24T23:40:09.000Z",
+      "url": "http://scp-wiki.wikidot.com/scp-9816",
+      "title": "SCP-9816",
+      "alternateTitle": "You Spin Me Right Round",
+      "rating": 21,
+      "createdAt": "2026-03-24T12:31:43.000Z",
       "tags": [
         "appliance",
-        "scp",
-        "temporal",
-        "thaumiel"
+        "black-comedy",
+        "comedy",
+        "neutralized",
+        "scp"
       ],
       "thumbnailUrl": "",
       "authors": [
-        "Spinebolt"
+        "Hyacinth _205"
+      ]
+    },
+    {
+      "url": "http://scp-wiki.wikidot.com/scp-112-arc",
+      "title": "SCP-112-ARC",
+      "alternateTitle": "Sex-Hating Sphere",
+      "rating": 10,
+      "createdAt": "2008-07-26T18:43:37.000Z",
+      "tags": [
+        "archived",
+        "keter",
+        "oria",
+        "radioactive",
+        "scp",
+        "sphere"
+      ],
+      "thumbnailUrl": "https://scp-wiki.wdfiles.com/local--files/scp-112-arc/Scp112.jpg",
+      "authors": [
+        "Bijhan"
       ]
     }
   ]
